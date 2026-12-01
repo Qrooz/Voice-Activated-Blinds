@@ -1,0 +1,35 @@
+{
+  "preservation": {
+    "src/mfcc_frontend.cpp": {
+      "sha256": "438ae447a64e2380ec77ed97d52617cd6c7d197433bccdba3bd1a1b332c2f8a7",
+      "matches_previous": true
+    },
+    "src/mfcc_tables.cpp": {
+      "sha256": "12a9881c43a1e2cf4a381114e6df5c7acddeddfcdd95d8ac21acad71fd0b2d03",
+      "matches_previous": true
+    },
+    "src/mfcc_validation.cpp": {
+      "sha256": "515dd1a3539aa012dd6df608bdda590fe1a9caeb61950083a868b699a7778b64",
+      "matches_previous": true
+    },
+    "examples/microphone_test/main.cpp": {
+      "sha256": "6dbee60e2741d224674f5fa690f3d1783485c7af4f9064318005122a3c7c05a1",
+      "matches_previous": true
+    }
+  },
+  "builds_passed": [
+    "voice_motor",
+    "live_kws",
+    "command_kws",
+    "mfcc_validation",
+    "kws_standalone",
+    "motor_test",
+    "freenove_esp32_s3_wroom"
+  ],
+  "flash_bytes": 539454,
+  "static_ram_bytes": 41324,
+  "host_safety_tests": "PASS, fake GPIO/timer, actual controller source",
+  "upload_port": "COM5",
+  "automatic_arm_or_movement_commands": false,
+  "powered_motor_testing": "operator must initiate manually"
+}

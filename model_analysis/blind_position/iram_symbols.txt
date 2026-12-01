@@ -1,0 +1,6 @@
+40375574 l     F .iram0.text	0000004e _ZN12_GLOBAL__N_13cutENS_6CutoffE
+403753dc l     F .iram0.text	00000145 _ZN12_GLOBAL__N_13lowEv
+40375524 l     F .iram0.text	00000050 _ZN12_GLOBAL__N_18stopPinsEv
+403755c4 l     F .iram0.text	0000005a _ZN12_GLOBAL__N_111endpointISREP9gptimer_tPK26gptimer_alarm_event_data_tPv
+40375620 l     F .iram0.text	0000005a _ZN12_GLOBAL__N_19safetyISREP9gptimer_tPK26gptimer_alarm_event_data_tPv
+403753b4 g     F .iram0.text	00000028 _Z25voiceMotorCaptureFaultISRv

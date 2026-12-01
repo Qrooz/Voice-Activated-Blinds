@@ -1,0 +1,32 @@
+MODE compact_confirmed_events
+CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+DIAG samples=1601280 capture_rate=16000.0/s published=496 predictions=496 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114416 largest=73716 minimum=114220 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+EVENT_SUMMARY total=0 up=0 down=0 stop=0 predictions=496 processing_mean_ms=60.220 processing_max_ms=60.908 trial_active=0 armed_up=1 armed_down=1 armed_stop=1
+CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+TRIAL_BEGIN id=2 expected=up duration_ms=6000 timestamp_ms=102998 SPEAK_AFTER_THIS_CUE
+TRIAL_RESULT id=2 expected=up outcome=miss duration_ms=6000 correct_events=0 wrong_events=0 duplicate_events=0 cue_to_correct_ms=NA speech_onset_latency_ms=NA
+CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+TRIAL_BEGIN id=3 expected=stop duration_ms=6000 timestamp_ms=111258 SPEAK_AFTER_THIS_CUE
+DIAG samples=1761280 capture_rate=16000.0/s published=546 predictions=546 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114416 largest=73716 minimum=114220 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+EVENT_SUMMARY total=0 up=0 down=0 stop=0 predictions=546 processing_mean_ms=60.220 processing_max_ms=60.908 trial_active=1 armed_up=1 armed_down=1 armed_stop=1
+TRIAL_RESULT id=3 expected=stop outcome=miss duration_ms=6000 correct_events=0 wrong_events=0 duplicate_events=0 cue_to_correct_ms=NA speech_onset_latency_ms=NA
+CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+TRIAL_BEGIN id=4 expected=silence duration_ms=10000 timestamp_ms=119398 SPEAK_AFTER_THIS_CUE
+DIAG samples=1921280 capture_rate=16000.0/s published=596 predictions=596 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114416 largest=73716 minimum=114220 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+EVENT_SUMMARY total=0 up=0 down=0 stop=0 predictions=596 processing_mean_ms=60.220 processing_max_ms=60.908 trial_active=1 armed_up=1 armed_down=1 armed_stop=1
+TRIAL_RESULT id=4 expected=silence outcome=clear duration_ms=10000 correct_events=0 wrong_events=0 duplicate_events=0 cue_to_correct_ms=NA speech_onset_latency_ms=NA
+CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+TRIAL_BEGIN id=5 expected=speech duration_ms=10000 timestamp_ms=131658 SPEAK_AFTER_THIS_CUE
+DIAG samples=2081280 capture_rate=15979.2/s published=646 predictions=646 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114416 largest=73716 minimum=114220 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+EVENT_SUMMARY total=0 up=0 down=0 stop=0 predictions=646 processing_mean_ms=60.219 processing_max_ms=60.908 trial_active=1 armed_up=1 armed_down=1 armed_stop=1
+TRIAL_RESULT id=5 expected=speech outcome=clear duration_ms=10000 correct_events=0 wrong_events=0 duplicate_events=0 cue_to_correct_ms=NA speech_onset_latency_ms=NA
+DIAG samples=2241792 capture_rate=16020.8/s published=696 predictions=696 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114416 largest=73716 minimum=114220 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+EVENT_SUMMARY total=0 up=0 down=0 stop=0 predictions=696 processing_mean_ms=60.218 processing_max_ms=60.908 trial_active=0 armed_up=1 armed_down=1 armed_stop=1
+CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+TRIAL_BEGIN id=6 expected=down duration_ms=6000 timestamp_ms=143886 SPEAK_AFTER_THIS_CUE
+TRIAL_RESULT id=6 expected=down outcome=miss duration_ms=6000 correct_events=0 wrong_events=0 duplicate_events=0 cue_to_correct_ms=NA speech_onset_latency_ms=NA

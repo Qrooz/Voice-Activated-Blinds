@@ -1,0 +1,73 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30b0
+entry 0x403c88b8
+
+COMMAND KWS: confirmed events, compact by default. No motor or network.
+POLICY_SELFTEST cases=10 failures=0 PASS (synthetic scores, not speech accuracy)
+CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+Commands (send newline): c=compact events, v=verbose all scores, config, stats, help
+set up|down|stop|background <0..1>; set confirm|rearm <1..10>; set cooldown <0 or 200..30000 ms>
+trial up|down|stop [6000 ms]; trial silence|speech [10000 ms]; cancel
+Cooldown is per-command INACTIVITY rearm, not a global command lockout. No motor control.
+16 kHz, LEFT microphone; BCLK=18 WS=17 DIN=16 L/R=GND; 24-bit I2S -> signed PCM16.
+1-second window, 200 ms hop. Send c/v/help with newline; compact prints confirmed events only.
+MFCC unchanged: positive-max normalization, guarded max<=0, legacy truncation/wrap quantization.
+MODEL PASS input=int8[1,49,10,1] scale=0.5847029090 zp=83; arena=98304 used=35500 bytes
+READY capture_core=0 inference_core=1 ring=32000 snapshots=64048 bytes. Waiting for 16000 samples.
+DIAG samples=0 capture_rate=0.0/s published=0 predictions=0 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114660 largest=73716 minimum=114480 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5784 arena_guards=PASS heap_integrity=PASS
+EVENT_SUMMARY total=0 up=0 down=0 stop=0 predictions=0 processing_mean_ms=0.000 processing_max_ms=0.000 trial_active=0 armed_up=1 armed_down=1 armed_stop=1
+CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+STATE configuration_changed confirmation_reset latches_preserved settings_are_RAM_only
+MODE verbose_all_scores
+KWS n=13 end_sample=54400 epoch=0 top=unknown score=0.925781 prep_ms=42.226 invoke_ms=18.089 total_ms=60.315 age_ms=60.470 rms=59.83 max=200 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.015625[-124] no=0.000000[-128] off=0.019531[-123] on=0.019531[-123] right=0.003906[-127] stop=0.000000[-128] up=0.000000[-128] yes=0.011719[-125] silence=0.000000[-128] unknown=0.925781[109]
+AUDIO min=-229 max=200 peak=229 mean=0.202 rms=59.829 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=14 end_sample=57600 epoch=0 top=unknown score=0.687500 prep_ms=42.221 invoke_ms=18.074 total_ms=60.295 age_ms=60.448 rms=59.98 max=200 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.007812[-126] left=0.042969[-117] no=0.007812[-126] off=0.023438[-122] on=0.019531[-123] right=0.015625[-124] stop=0.019531[-123] up=0.003906[-127] yes=0.140625[-92] silence=0.023438[-122] unknown=0.687500[48]
+AUDIO min=-229 max=200 peak=229 mean=-1.283 rms=59.975 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=15 end_sample=60800 epoch=0 top=unknown score=0.761719 prep_ms=42.233 invoke_ms=18.086 total_ms=60.319 age_ms=60.472 rms=57.76 max=200 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.007812[-126] left=0.035156[-119] no=0.003906[-127] off=0.027344[-121] on=0.019531[-123] right=0.011719[-125] stop=0.027344[-121] up=0.003906[-127] yes=0.074219[-109] silence=0.019531[-123] unknown=0.761719[67]
+AUDIO min=-229 max=200 peak=229 mean=-0.867 rms=57.763 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=16 end_sample=64000 epoch=0 top=unknown score=0.765625 prep_ms=42.223 invoke_ms=18.071 total_ms=60.294 age_ms=60.446 rms=56.71 max=197 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.003906[-127] left=0.019531[-123] no=0.011719[-125] off=0.007812[-126] on=0.011719[-125] right=0.007812[-126] stop=0.007812[-126] up=0.000000[-128] yes=0.156250[-88] silence=0.003906[-127] unknown=0.765625[68]
+AUDIO min=-229 max=197 peak=229 mean=0.363 rms=56.712 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=17 end_sample=67200 epoch=0 top=yes score=0.429688 prep_ms=42.229 invoke_ms=18.086 total_ms=60.315 age_ms=60.464 rms=54.93 max=197 guarded=0 wraps=0
+SCORES down=0.019531[-123] go=0.015625[-124] left=0.042969[-117] no=0.074219[-109] off=0.011719[-125] on=0.007812[-126] right=0.011719[-125] stop=0.003906[-127] up=0.003906[-127] yes=0.429688[-18] silence=0.011719[-125] unknown=0.371094[-33]
+AUDIO min=-229 max=197 peak=229 mean=-0.287 rms=54.931 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=18 end_sample=70400 epoch=0 top=unknown score=0.609375 prep_ms=42.224 invoke_ms=18.070 total_ms=60.294 age_ms=60.442 rms=52.27 max=183 guarded=0 wraps=0
+SCORES down=0.027344[-121] go=0.046875[-116] left=0.035156[-119] no=0.039062[-118] off=0.058594[-113] on=0.027344[-121] right=0.027344[-121] stop=0.023438[-122] up=0.035156[-119] yes=0.035156[-119] silence=0.035156[-119] unknown=0.609375[28]
+AUDIO min=-160 max=183 peak=183 mean=-1.108 rms=52.274 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=19 end_sample=73600 epoch=0 top=unknown score=0.484375 prep_ms=42.231 invoke_ms=18.084 total_ms=60.315 age_ms=60.465 rms=51.55 max=183 guarded=0 wraps=0
+SCORES down=0.019531[-123] go=0.023438[-122] left=0.085938[-106] no=0.042969[-117] off=0.097656[-103] on=0.019531[-123] right=0.031250[-120] stop=0.035156[-119] up=0.054688[-114] yes=0.062500[-112] silence=0.042969[-117] unknown=0.484375[-4]
+AUDIO min=-160 max=183 peak=183 mean=-0.001 rms=51.547 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=20 end_sample=76800 epoch=0 top=unknown score=0.570312 prep_ms=42.203 invoke_ms=18.072 total_ms=60.275 age_ms=60.424 rms=56.71 max=299 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.023438[-122] left=0.117188[-98] no=0.027344[-121] off=0.085938[-106] on=0.011719[-125] right=0.023438[-122] stop=0.023438[-122] up=0.054688[-114] yes=0.042969[-117] silence=0.011719[-125] unknown=0.570312[18]
+AUDIO min=-180 max=299 peak=299 mean=0.309 rms=56.712 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=21 end_sample=80000 epoch=0 top=unknown score=0.558594 prep_ms=42.218 invoke_ms=18.083 total_ms=60.301 age_ms=60.450 rms=59.37 max=299 guarded=0 wraps=0
+SCORES down=0.015625[-124] go=0.031250[-120] left=0.062500[-112] no=0.046875[-116] off=0.113281[-99] on=0.011719[-125] right=0.015625[-124] stop=0.015625[-124] up=0.097656[-103] yes=0.023438[-122] silence=0.003906[-127] unknown=0.558594[15]
+AUDIO min=-231 max=299 peak=299 mean=-0.932 rms=59.368 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=22 end_sample=83200 epoch=0 top=unknown score=0.410156 prep_ms=42.210 invoke_ms=18.071 total_ms=60.281 age_ms=60.429 rms=61.19 max=299 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.007812[-126] left=0.148438[-90] no=0.007812[-126] off=0.230469[-69] on=0.003906[-127] right=0.035156[-119] stop=0.007812[-126] up=0.113281[-99] yes=0.023438[-122] silence=0.011719[-125] unknown=0.410156[-23]
+AUDIO min=-231 max=299 peak=299 mean=-0.449 rms=61.190 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=23 end_sample=86400 epoch=0 top=unknown score=0.496094 prep_ms=42.256 invoke_ms=18.102 total_ms=60.358 age_ms=60.509 rms=62.94 max=299 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.011719[-125] left=0.085938[-106] no=0.011719[-125] off=0.156250[-88] on=0.011719[-125] right=0.011719[-125] stop=0.011719[-125] up=0.156250[-88] yes=0.027344[-121] silence=0.011719[-125] unknown=0.496094[-1]
+AUDIO min=-231 max=299 peak=299 mean=-1.297 rms=62.939 near_clip=0 affine_out_of_range=0 wraps=0
+MODE compact_confirmed_events
+CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+TRIAL_BEGIN id=1 expected=silence duration_ms=2000 timestamp_ms=8878 SPEAK_AFTER_THIS_CUE
+TRIAL_RESULT id=1 expected=silence outcome=clear duration_ms=2000 correct_events=0 wrong_events=0 duplicate_events=0 cue_to_correct_ms=NA speech_onset_latency_ms=NA
+DIAG samples=160768 capture_rate=15997.9/s published=46 predictions=46 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114416 largest=73716 minimum=114224 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+EVENT_SUMMARY total=0 up=0 down=0 stop=0 predictions=46 processing_mean_ms=60.261 processing_max_ms=60.908 trial_active=0 armed_up=1 armed_down=1 armed_stop=1
+EVENT_SUMMARY total=0 up=0 down=0 stop=0 predictions=57 processing_mean_ms=60.256 processing_max_ms=60.908 trial_active=0 armed_up=1 armed_down=1 armed_stop=1
+DIAG samples=320768 capture_rate=16000.0/s published=96 predictions=96 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114416 largest=73716 minimum=114224 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+EVENT_SUMMARY total=0 up=0 down=0 stop=0 predictions=96 processing_mean_ms=60.237 processing_max_ms=60.908 trial_active=0 armed_up=1 armed_down=1 armed_stop=1

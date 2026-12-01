@@ -1,0 +1,18 @@
+{
+  "commands_sent": [
+    "h",
+    "s",
+    "x",
+    "h"
+  ],
+  "movement_commands_sent": false,
+  "stopped_state_pass": true,
+  "motor_rotation_tested": false,
+  "runtime_cutoff_with_motor_tested": false,
+  "sleep_pullup_verified": false,
+  "states": [
+    "STATE STOPPED ready=yes GPIO12=0 GPIO13=0",
+    "STATE STOPPED ready=yes GPIO12=0 GPIO13=0",
+    "STATE STOPPED ready=yes GPIO12=0 GPIO13=0"
+  ]
+}

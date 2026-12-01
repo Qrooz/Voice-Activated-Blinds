@@ -1,0 +1,401 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30b0
+entry 0x403c88b8
+
+Milestone 1: standalone MLCommons DS-CNN; microphone test preserved in examples/microphone_test.
+No microphone preprocessing, live recognition, networking or motor control.
+MEM startup: internal_free=355136 largest=294900 minimum=349988; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+PSRAM detected=yes size=8388608 expected=8388608 bytes
+PSRAM test PASS: 262144 bytes, two patterns, external_address=yes (not a full-memory test)
+MEM after PSRAM test/free: internal_free=355136 largest=294900 minimum=349848; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+Model bytes=53936 schema=3 runtime_schema=3; bundled Arduino TFLM/ESP-NN
+Arena allocated=98304 used=35500 bytes; internal=yes aligned16=yes
+INPUT dims=[1,49,10,1] type=int8(9) bytes=490 scale=0.5847029090 zero_point=83
+OUTPUT dims=[1,12] type=int8(9) bytes=12 scale=0.0039062500 zero_point=-128
+MODEL INIT PASS; official MLCommons prequantized 490-byte feature fixture.
+Upstream fixture has no supplied golden scores/semantic label. First result is a repeatability baseline, not an accuracy assertion.
+
+INFERENCE 1: invoke=18.509 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 1 runs: min=18.509 mean=18.509 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256188; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+
+INFERENCE 10: invoke=17.601 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 10 runs: min=17.598 mean=17.720 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 20: invoke=17.598 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 20 runs: min=17.598 mean=17.679 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 30: invoke=17.598 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 30 runs: min=17.598 mean=17.665 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 40: invoke=17.600 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 40 runs: min=17.597 mean=17.658 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 50: invoke=17.598 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 50 runs: min=17.597 mean=17.654 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 60: invoke=17.598 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 60 runs: min=17.597 mean=17.651 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 70: invoke=17.600 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 70 runs: min=17.597 mean=17.649 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 80: invoke=17.598 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 80 runs: min=17.597 mean=17.647 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 90: invoke=17.598 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 90 runs: min=17.597 mean=17.646 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 100: invoke=17.600 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 100 runs: min=17.597 mean=17.645 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+SOAK PASS: 100 successful identical inferences, guards and heap integrity intact.
+RESOURCE CHECK: PASS. Continuing fixed-fixture inference once per second.
+
+INFERENCE 101: invoke=17.924 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 101 runs: min=17.597 mean=17.648 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 102: invoke=17.913 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 102 runs: min=17.597 mean=17.651 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 103: invoke=17.919 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 103 runs: min=17.597 mean=17.653 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 104: invoke=17.907 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 104 runs: min=17.597 mean=17.656 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 105: invoke=17.917 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 105 runs: min=17.597 mean=17.658 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 106: invoke=17.910 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 106 runs: min=17.597 mean=17.661 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 107: invoke=17.919 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 107 runs: min=17.597 mean=17.663 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 108: invoke=17.906 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 108 runs: min=17.597 mean=17.665 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 109: invoke=17.919 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 109 runs: min=17.597 mean=17.668 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes
+
+INFERENCE 110: invoke=17.907 ms
+   0 down     raw=-128 score=0.000000
+   1 go       raw=-128 score=0.000000
+   2 left     raw=-128 score=0.000000
+   3 no       raw=-128 score=0.000000
+   4 off      raw=-128 score=0.000000
+   5 on       raw= 127 score=0.996094
+   6 right    raw=-128 score=0.000000
+   7 stop     raw=-128 score=0.000000
+   8 up       raw=-128 score=0.000000
+   9 yes      raw=-128 score=0.000000
+  10 silence  raw=-128 score=0.000000
+  11 unknown  raw=-128 score=0.000000
+Predicted=on score=0.996094 score_sum=0.996094 (quantized softmax)
+Timing over 110 runs: min=17.597 mean=17.670 max=18.509 ms
+MEM after inference: internal_free=256272 largest=200692 minimum=256124; PSRAM_total=8388608 free=8384788 largest=8257524 bytes
+CHECK heap_integrity=PASS arena_guards=PASS repeat_outputs=PASS internal_heap_delta=0 bytes

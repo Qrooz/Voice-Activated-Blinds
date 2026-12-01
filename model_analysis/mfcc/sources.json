@@ -1,0 +1,39 @@
+{
+  "get_dataset.py": {
+    "url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/keyword_spotting/get_dataset.py",
+    "sha256": "ddfe37b074cf778d3d6cc8e657fcadd0ce031844b97cbbebc3a424af9041dc7c"
+  },
+  "keras_model.py": {
+    "url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/keyword_spotting/keras_model.py",
+    "sha256": "0e0a1309cd179b5c235beb31c63c168ac74196fa378de0ed8aba7197826c697d"
+  },
+  "kws_util.py": {
+    "url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/keyword_spotting/kws_util.py",
+    "sha256": "4565d66aaf4a0f65fda9361156428e3ca37d6e8c20f8bc6c19dd703df5d7050f"
+  },
+  "eval_quantized_model.py": {
+    "url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/keyword_spotting/eval_quantized_model.py",
+    "sha256": "b02d7448c4ebb557ce728b32c229f9f0dbc4309f49e3e91a3f2bd981a7466123"
+  },
+  "down.wav": {
+    "url": "https://storage.googleapis.com/download.tensorflow.org/data/speech_commands_test_set_v0.02.tar.gz#./down/3659fc1c_nohash_1.wav",
+    "sha256": "1152a0e46d9d03be369f484cabc75b0e9286da88d6835658ab2678d0fe02f7e3"
+  },
+  "stop.wav": {
+    "url": "https://storage.googleapis.com/download.tensorflow.org/data/speech_commands_test_set_v0.02.tar.gz#./stop/3659fc1c_nohash_1.wav",
+    "sha256": "fe3ae7607e96a3f004840a19c0b9c57b81703040dff6acb2066479102c251f59"
+  },
+  "up.wav": {
+    "url": "https://storage.googleapis.com/download.tensorflow.org/data/speech_commands_test_set_v0.02.tar.gz#./up/0cb74144_nohash_2.wav",
+    "sha256": "881a2c08ed532f9b810dab817d8305c61c6be83e8df58b60e7b3f5452d664ad0"
+  },
+  "_tflm_revision": "9611ed2e1cfa75a58b8217baf024e14f656d7b37",
+  "yes.wav": {
+    "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/9611ed2e1cfa75a58b8217baf024e14f656d7b37/tensorflow/lite/micro/examples/micro_speech/testdata/yes_1000ms.wav",
+    "sha256": "b40e137a9d25bbdf135e03fa0f6bff4696d0bfc203aef8bc73b27c9428ba5a92"
+  },
+  "no.wav": {
+    "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/9611ed2e1cfa75a58b8217baf024e14f656d7b37/tensorflow/lite/micro/examples/micro_speech/testdata/no_1000ms.wav",
+    "sha256": "21e2b640385e4a751d480a87ae5a1633a6ff00e838b0e2ad48b22f8034e946d8"
+  }
+}

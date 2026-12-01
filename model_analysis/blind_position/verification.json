@@ -1,0 +1,59 @@
+{
+  "builds_passed": [
+    "voice_motor",
+    "command_kws"
+  ],
+  "flash_bytes": 545430,
+  "static_ram_bytes": 41396,
+  "host_test": "tools/test_voice_motor_host.py PASS: actual controller and Serial UI with simulated GPIO/timers",
+  "requested_scenarios_passed_in_simulation": [
+    "full_up",
+    "full_down",
+    "partial_up_stop",
+    "resume_up",
+    "partial_down_stop",
+    "reverse_and_stop_during_reversal",
+    "repeats_do_not_extend",
+    "ignore_endpoint_commands",
+    "emergency_stop_and_uncalibrated_startup"
+  ],
+  "original_command_policy_cases_passed": 10,
+  "additional_checks": [
+    "asymmetric_direction_times",
+    "independent_max_irq_with_endpoint_disabled",
+    "foreground_fallback_with_irqs_disabled",
+    "position_at_actual_fault_cutoff",
+    "stale_callback_rejected",
+    "invalid_calibration_and_travel",
+    "serial_test_mode_isolation",
+    "manual_emergency_parser",
+    "timer_install_failure_before_HIGH"
+  ],
+  "irq_functions_in_iram": true,
+  "preservation": {
+    "src/mfcc_frontend.cpp": {
+      "sha256": "438ae447a64e2380ec77ed97d52617cd6c7d197433bccdba3bd1a1b332c2f8a7",
+      "unchanged": true
+    },
+    "src/mfcc_tables.cpp": {
+      "sha256": "12a9881c43a1e2cf4a381114e6df5c7acddeddfcdd95d8ac21acad71fd0b2d03",
+      "unchanged": true
+    },
+    "src/live_kws.cpp": {
+      "sha256": "ab6f4dc57c586800ac77e24ea22b4a9e4195824f10b1e3f19590301637907f10",
+      "unchanged": true
+    },
+    "src/command_events.cpp": {
+      "sha256": "5623fe01dec0aa14aaa675017941a6f80949afe3077d4cbe4b4d48e822f890bf",
+      "unchanged": true
+    },
+    "src/motor_test.cpp": {
+      "sha256": "7d2e24167be997a71b526340ff049bf8f1451ee52ba31689b0d02e36e8e19f2f",
+      "unchanged": true
+    }
+  },
+  "uploaded": false,
+  "hardware_motion_commands_sent": false,
+  "hardware_position_accuracy_tested": false,
+  "runtime_benchmark_current_firmware": false
+}

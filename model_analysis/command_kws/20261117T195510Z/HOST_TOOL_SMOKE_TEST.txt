@@ -1,0 +1,1 @@
+Recorder integration test only. No requested speech/actions were supplied. All five rows are human-invalid and excluded from recognition metrics.

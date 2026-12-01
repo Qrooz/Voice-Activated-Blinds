@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "port": "COM5",
+  "duration_s": 45,
+  "commands_sent": [
+    "config",
+    "stats",
+    "v",
+    "c",
+    "s",
+    "!",
+    "stats",
+    "stats"
+  ],
+  "arm_or_movement_commands_sent": false,
+  "powered_movement_tested": false,
+  "motor_noise_tested": false,
+  "last_diagnostics": "DIAG samples=641792 capture_rate=16000.0/s published=196 predictions=196 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK",
+  "last_memory": "MEM internal_free=112900 largest=71668 minimum=112900 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=4572 arena_guards=PASS heap_integrity=PASS",
+  "last_summary": "EVENT_SUMMARY total=0 up=0 down=0 stop=0 predictions=196 processing_mean_ms=60.270 processing_max_ms=60.897 trial_active=0 armed_up=1 armed_down=1 armed_stop=1",
+  "states": [
+    "MOTOR_STATE timestamp_ms=1665 state=STOPPED armed=0 episode=0 pending=STOPPED starts=0 stops=1 safety_timeouts=0 faults=0 GPIO12=0 GPIO13=0",
+    "MOTOR_STATE timestamp_ms=3881 state=STOPPED armed=0 episode=0 pending=STOPPED starts=0 stops=1 safety_timeouts=0 faults=0 GPIO12=0 GPIO13=0",
+    "MOTOR_STATE timestamp_ms=11767 state=STOPPED armed=0 episode=0 pending=STOPPED starts=0 stops=1 safety_timeouts=0 faults=0 GPIO12=0 GPIO13=0",
+    "MOTOR_STATE timestamp_ms=21775 state=STOPPED armed=0 episode=0 pending=STOPPED starts=0 stops=2 safety_timeouts=0 faults=0 GPIO12=0 GPIO13=0",
+    "MOTOR_STATE timestamp_ms=26952 state=STOPPED armed=0 episode=0 pending=STOPPED starts=0 stops=3 safety_timeouts=0 faults=0 GPIO12=0 GPIO13=0",
+    "MOTOR_STATE timestamp_ms=31775 state=STOPPED armed=0 episode=0 pending=STOPPED starts=0 stops=3 safety_timeouts=0 faults=0 GPIO12=0 GPIO13=0",
+    "MOTOR_STATE timestamp_ms=39920 state=STOPPED armed=0 episode=0 pending=STOPPED starts=0 stops=3 safety_timeouts=0 faults=0 GPIO12=0 GPIO13=0",
+    "MOTOR_STATE timestamp_ms=41775 state=STOPPED armed=0 episode=0 pending=STOPPED starts=0 stops=3 safety_timeouts=0 faults=0 GPIO12=0 GPIO13=0"
+  ],
+  "verbose_windows": 60,
+  "prep_ms": {
+    "mean": 42.2211,
+    "max": 42.245
+  },
+  "invoke_ms": {
+    "mean": 18.092166666666675,
+    "max": 18.254
+  },
+  "total_ms": {
+    "mean": 60.31326666666665,
+    "max": 60.499
+  }
+}

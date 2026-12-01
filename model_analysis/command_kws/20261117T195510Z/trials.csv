@@ -1,0 +1,6 @@
+trial,expected,outcome,correct_events,wrong_events,duplicate_events,cue_to_correct_ms,speech_onset_latency_ms,human_confirmed_action,duration_ms,config
+1,up,miss,0,0,0,NA,NA,false,6000,CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+2,stop,miss,0,0,0,NA,NA,false,6000,CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+3,silence,clear,0,0,0,NA,NA,false,10000,CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+4,speech,clear,0,0,0,NA,NA,false,10000,CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200
+5,down,miss,0,0,0,NA,NA,false,6000,CONFIG up=0.700 down=0.700 stop=0.850 confirm=2 stop_confirm=1 background=0.600 rearm=2 cooldown=2000 hop_ms=200

@@ -1,0 +1,524 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30b0
+entry 0x403c88b8
+
+Milestone 3: LIVE KWS DIAGNOSTICS. No motor, network or prediction filtering.
+16 kHz, LEFT microphone; BCLK=18 WS=17 DIN=16 L/R=GND; 24-bit I2S -> signed PCM16.
+1-second window, 200 ms hop. v=verbose (default), c=compact, ?=help.
+MFCC unchanged: positive-max normalization, guarded max<=0, legacy truncation/wrap quantization.
+MODEL PASS input=int8[1,49,10,1] scale=0.5847029090 zp=83; arena=98304 used=35500 bytes
+READY capture_core=0 inference_core=1 ring=32000 snapshots=64048 bytes. Waiting for 16000 samples.
+DIAG samples=0 capture_rate=0.0/s published=0 predictions=0 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114980 largest=73716 minimum=114800 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5704 arena_guards=PASS heap_integrity=PASS
+KWS n=1 end_sample=16000 epoch=0 top=unknown score=0.691406 prep_ms=42.305 invoke_ms=18.644 total_ms=60.949 age_ms=61.013 rms=629.28 max=28672 guarded=0 wraps=0
+SCORES down=0.058594[-113] go=0.050781[-115] left=0.027344[-121] no=0.039062[-118] off=0.015625[-124] on=0.015625[-124] right=0.011719[-125] stop=0.015625[-124] up=0.035156[-119] yes=0.035156[-119] silence=0.003906[-127] unknown=0.691406[49]
+AUDIO min=-7095 max=28672 peak=28672 mean=-0.840 rms=629.283 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=2 end_sample=19200 epoch=0 top=unknown score=0.957031 prep_ms=42.216 invoke_ms=18.102 total_ms=60.318 age_ms=60.381 rms=78.24 max=272 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.000000[-128] left=0.003906[-127] no=0.007812[-126] off=0.000000[-128] on=0.000000[-128] right=0.000000[-128] stop=0.000000[-128] up=0.003906[-127] yes=0.011719[-125] silence=0.000000[-128] unknown=0.957031[117]
+AUDIO min=-366 max=272 peak=366 mean=-3.310 rms=78.237 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=3 end_sample=22400 epoch=0 top=unknown score=0.816406 prep_ms=42.227 invoke_ms=18.108 total_ms=60.335 age_ms=60.400 rms=65.72 max=272 guarded=0 wraps=0
+SCORES down=0.023438[-122] go=0.007812[-126] left=0.007812[-126] no=0.007812[-126] off=0.011719[-125] on=0.015625[-124] right=0.003906[-127] stop=0.007812[-126] up=0.023438[-122] yes=0.046875[-116] silence=0.039062[-118] unknown=0.816406[81]
+AUDIO min=-206 max=272 peak=272 mean=10.285 rms=65.721 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=4 end_sample=25600 epoch=0 top=unknown score=0.812500 prep_ms=42.219 invoke_ms=18.086 total_ms=60.305 age_ms=60.367 rms=62.07 max=231 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.003906[-127] left=0.019531[-123] no=0.003906[-127] off=0.007812[-126] on=0.007812[-126] right=0.003906[-127] stop=0.003906[-127] up=0.011719[-125] yes=0.046875[-116] silence=0.070312[-110] unknown=0.812500[80]
+AUDIO min=-195 max=231 peak=231 mean=4.995 rms=62.067 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=5 end_sample=28800 epoch=0 top=unknown score=0.394531 prep_ms=42.224 invoke_ms=18.109 total_ms=60.333 age_ms=60.398 rms=70.29 max=309 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.003906[-127] left=0.093750[-104] no=0.003906[-127] off=0.058594[-113] on=0.023438[-122] right=0.007812[-126] stop=0.015625[-124] up=0.343750[-40] yes=0.011719[-125] silence=0.039062[-118] unknown=0.394531[-27]
+AUDIO min=-332 max=309 peak=332 mean=3.833 rms=70.288 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=6 end_sample=32000 epoch=0 top=unknown score=0.558594 prep_ms=42.215 invoke_ms=18.087 total_ms=60.302 age_ms=60.363 rms=70.89 max=309 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.000000[-128] left=0.152344[-89] no=0.000000[-128] off=0.011719[-125] on=0.003906[-127] right=0.042969[-117] stop=0.007812[-126] up=0.015625[-124] yes=0.023438[-122] silence=0.175781[-83] unknown=0.558594[15]
+AUDIO min=-332 max=309 peak=332 mean=1.561 rms=70.887 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=7 end_sample=35200 epoch=0 top=left score=0.414062 prep_ms=42.224 invoke_ms=18.109 total_ms=60.333 age_ms=60.398 rms=75.23 max=330 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.414062[-22] no=0.000000[-128] off=0.007812[-126] on=0.000000[-128] right=0.035156[-119] stop=0.019531[-123] up=0.062500[-112] yes=0.003906[-127] silence=0.035156[-119] unknown=0.414062[-22]
+AUDIO min=-366 max=330 peak=366 mean=0.436 rms=75.234 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=8 end_sample=38400 epoch=0 top=up score=0.312500 prep_ms=42.212 invoke_ms=18.085 total_ms=60.297 age_ms=60.360 rms=73.51 max=330 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.003906[-127] left=0.269531[-59] no=0.000000[-128] off=0.062500[-112] on=0.007812[-126] right=0.027344[-121] stop=0.062500[-112] up=0.312500[-48] yes=0.003906[-127] silence=0.035156[-119] unknown=0.203125[-76]
+AUDIO min=-366 max=330 peak=366 mean=0.203 rms=73.511 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=9 end_sample=41600 epoch=0 top=unknown score=0.621094 prep_ms=42.222 invoke_ms=18.107 total_ms=60.329 age_ms=60.394 rms=72.72 max=330 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.003906[-127] left=0.167969[-85] no=0.000000[-128] off=0.027344[-121] on=0.007812[-126] right=0.031250[-120] stop=0.011719[-125] up=0.062500[-112] yes=0.007812[-126] silence=0.062500[-112] unknown=0.621094[31]
+AUDIO min=-366 max=330 peak=366 mean=0.380 rms=72.724 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=10 end_sample=44800 epoch=0 top=unknown score=0.398438 prep_ms=42.207 invoke_ms=18.092 total_ms=60.299 age_ms=60.363 rms=62.37 max=330 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.007812[-126] left=0.027344[-121] no=0.003906[-127] off=0.167969[-85] on=0.019531[-123] right=0.007812[-126] stop=0.015625[-124] up=0.300781[-51] yes=0.007812[-126] silence=0.046875[-116] unknown=0.398438[-26]
+AUDIO min=-366 max=330 peak=366 mean=-0.373 rms=62.371 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=11 end_sample=48000 epoch=0 top=unknown score=0.582031 prep_ms=42.213 invoke_ms=18.105 total_ms=60.318 age_ms=60.383 rms=60.31 max=330 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.007812[-126] left=0.003906[-127] no=0.000000[-128] off=0.066406[-111] on=0.031250[-120] right=0.003906[-127] stop=0.011719[-125] up=0.281250[-56] yes=0.003906[-127] silence=0.003906[-127] unknown=0.582031[21]
+AUDIO min=-366 max=330 peak=366 mean=-0.587 rms=60.307 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=12 end_sample=51200 epoch=0 top=unknown score=0.636719 prep_ms=42.214 invoke_ms=18.092 total_ms=60.306 age_ms=60.369 rms=53.26 max=192 guarded=0 wraps=0
+SCORES down=0.015625[-124] go=0.031250[-120] left=0.003906[-127] no=0.007812[-126] off=0.082031[-107] on=0.023438[-122] right=0.000000[-128] stop=0.035156[-119] up=0.148438[-90] yes=0.007812[-126] silence=0.003906[-127] unknown=0.636719[35]
+AUDIO min=-167 max=192 peak=192 mean=-0.878 rms=53.258 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=13 end_sample=54400 epoch=0 top=unknown score=0.910156 prep_ms=42.223 invoke_ms=18.107 total_ms=60.330 age_ms=60.395 rms=53.34 max=192 guarded=0 wraps=0
+SCORES down=0.015625[-124] go=0.007812[-126] left=0.007812[-126] no=0.003906[-127] off=0.015625[-124] on=0.007812[-126] right=0.003906[-127] stop=0.003906[-127] up=0.019531[-123] yes=0.003906[-127] silence=0.000000[-128] unknown=0.910156[105]
+AUDIO min=-167 max=192 peak=192 mean=-0.781 rms=53.342 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=14 end_sample=57600 epoch=0 top=unknown score=0.761719 prep_ms=42.213 invoke_ms=18.093 total_ms=60.306 age_ms=60.369 rms=53.95 max=196 guarded=0 wraps=0
+SCORES down=0.023438[-122] go=0.011719[-125] left=0.011719[-125] no=0.007812[-126] off=0.046875[-116] on=0.066406[-111] right=0.003906[-127] stop=0.007812[-126] up=0.035156[-119] yes=0.011719[-125] silence=0.011719[-125] unknown=0.761719[67]
+AUDIO min=-167 max=196 peak=196 mean=-0.425 rms=53.954 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=15 end_sample=60800 epoch=0 top=unknown score=0.750000 prep_ms=42.217 invoke_ms=18.106 total_ms=60.323 age_ms=60.387 rms=58.10 max=224 guarded=0 wraps=0
+SCORES down=0.023438[-122] go=0.046875[-116] left=0.007812[-126] no=0.011719[-125] off=0.015625[-124] on=0.023438[-122] right=0.015625[-124] stop=0.015625[-124] up=0.035156[-119] yes=0.015625[-124] silence=0.035156[-119] unknown=0.750000[64]
+AUDIO min=-242 max=224 peak=242 mean=-1.348 rms=58.099 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=16 end_sample=64000 epoch=0 top=unknown score=0.847656 prep_ms=42.208 invoke_ms=18.093 total_ms=60.301 age_ms=60.363 rms=63.04 max=234 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.015625[-124] left=0.007812[-126] no=0.003906[-127] off=0.019531[-123] on=0.046875[-116] right=0.007812[-126] stop=0.003906[-127] up=0.011719[-125] yes=0.015625[-124] silence=0.015625[-124] unknown=0.847656[89]
+AUDIO min=-312 max=234 peak=312 mean=-0.227 rms=63.036 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=17 end_sample=67200 epoch=0 top=unknown score=0.781250 prep_ms=42.214 invoke_ms=18.105 total_ms=60.319 age_ms=60.383 rms=62.43 max=234 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.007812[-126] left=0.000000[-128] no=0.000000[-128] off=0.019531[-123] on=0.160156[-87] right=0.000000[-128] stop=0.000000[-128] up=0.019531[-123] yes=0.003906[-127] silence=0.003906[-127] unknown=0.781250[72]
+AUDIO min=-312 max=234 peak=312 mean=-0.273 rms=62.433 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=18 end_sample=70400 epoch=0 top=off score=0.390625 prep_ms=42.202 invoke_ms=18.091 total_ms=60.293 age_ms=60.356 rms=62.83 max=234 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.007812[-126] left=0.000000[-128] no=0.000000[-128] off=0.390625[-28] on=0.292969[-53] right=0.000000[-128] stop=0.003906[-127] up=0.093750[-104] yes=0.007812[-126] silence=0.000000[-128] unknown=0.191406[-79]
+AUDIO min=-312 max=234 peak=312 mean=-0.345 rms=62.829 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=19 end_sample=73600 epoch=0 top=unknown score=0.417969 prep_ms=42.215 invoke_ms=18.108 total_ms=60.323 age_ms=60.389 rms=63.44 max=234 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.023438[-122] left=0.000000[-128] no=0.000000[-128] off=0.203125[-76] on=0.273438[-58] right=0.000000[-128] stop=0.003906[-127] up=0.062500[-112] yes=0.003906[-127] silence=0.000000[-128] unknown=0.417969[-21]
+AUDIO min=-312 max=234 peak=312 mean=-0.264 rms=63.439 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=20 end_sample=76800 epoch=0 top=on score=0.425781 prep_ms=42.200 invoke_ms=18.087 total_ms=60.287 age_ms=60.350 rms=58.77 max=234 guarded=0 wraps=0
+SCORES down=0.019531[-123] go=0.003906[-127] left=0.000000[-128] no=0.000000[-128] off=0.179688[-82] on=0.425781[-19] right=0.000000[-128] stop=0.003906[-127] up=0.046875[-116] yes=0.003906[-127] silence=0.000000[-128] unknown=0.316406[-47]
+AUDIO min=-312 max=234 peak=312 mean=-0.141 rms=58.771 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=21 end_sample=80000 epoch=0 top=unknown score=0.914062 prep_ms=42.212 invoke_ms=18.107 total_ms=60.319 age_ms=60.385 rms=57.89 max=219 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.000000[-128] no=0.000000[-128] off=0.050781[-115] on=0.027344[-121] right=0.000000[-128] stop=0.000000[-128] up=0.003906[-127] yes=0.000000[-128] silence=0.000000[-128] unknown=0.914062[106]
+AUDIO min=-224 max=219 peak=224 mean=-0.504 rms=57.894 near_clip=0 affine_out_of_range=0 wraps=0
+DIAG samples=81664 capture_rate=16016.3/s published=21 predictions=21 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114892 largest=73716 minimum=114700 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+KWS n=22 end_sample=83200 epoch=0 top=unknown score=0.984375 prep_ms=42.242 invoke_ms=18.277 total_ms=60.519 age_ms=60.579 rms=59.81 max=219 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.000000[-128] no=0.000000[-128] off=0.003906[-127] on=0.007812[-126] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.000000[-128] silence=0.000000[-128] unknown=0.984375[124]
+AUDIO min=-224 max=219 peak=224 mean=-0.141 rms=59.811 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=23 end_sample=86400 epoch=0 top=unknown score=0.984375 prep_ms=42.218 invoke_ms=18.128 total_ms=60.346 age_ms=60.412 rms=59.76 max=219 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.000000[-128] no=0.000000[-128] off=0.000000[-128] on=0.003906[-127] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.003906[-127] silence=0.000000[-128] unknown=0.984375[124]
+AUDIO min=-224 max=219 peak=224 mean=-0.211 rms=59.763 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=24 end_sample=89600 epoch=0 top=unknown score=0.964844 prep_ms=42.215 invoke_ms=18.112 total_ms=60.327 age_ms=60.389 rms=59.97 max=219 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.007812[-126] left=0.003906[-127] no=0.003906[-127] off=0.003906[-127] on=0.003906[-127] right=0.003906[-127] stop=0.000000[-128] up=0.003906[-127] yes=0.003906[-127] silence=0.000000[-128] unknown=0.964844[119]
+AUDIO min=-224 max=219 peak=224 mean=-1.566 rms=59.974 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=25 end_sample=92800 epoch=0 top=unknown score=0.878906 prep_ms=42.223 invoke_ms=18.120 total_ms=60.343 age_ms=60.408 rms=63.62 max=219 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.011719[-125] left=0.011719[-125] no=0.011719[-125] off=0.011719[-125] on=0.011719[-125] right=0.007812[-126] stop=0.003906[-127] up=0.031250[-120] yes=0.007812[-126] silence=0.000000[-128] unknown=0.878906[97]
+AUDIO min=-224 max=219 peak=224 mean=-0.647 rms=63.623 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=26 end_sample=96000 epoch=0 top=unknown score=0.410156 prep_ms=42.222 invoke_ms=18.115 total_ms=60.337 age_ms=60.400 rms=61.01 max=211 guarded=0 wraps=0
+SCORES down=0.148438[-90] go=0.097656[-103] left=0.011719[-125] no=0.148438[-90] off=0.039062[-118] on=0.035156[-119] right=0.003906[-127] stop=0.046875[-116] up=0.054688[-114] yes=0.003906[-127] silence=0.000000[-128] unknown=0.410156[-23]
+AUDIO min=-202 max=211 peak=211 mean=-0.855 rms=61.008 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=27 end_sample=99200 epoch=0 top=unknown score=0.320312 prep_ms=42.227 invoke_ms=18.121 total_ms=60.348 age_ms=60.413 rms=59.03 max=211 guarded=0 wraps=0
+SCORES down=0.238281[-67] go=0.179688[-82] left=0.003906[-127] no=0.156250[-88] off=0.019531[-123] on=0.019531[-123] right=0.000000[-128] stop=0.031250[-120] up=0.031250[-120] yes=0.000000[-128] silence=0.000000[-128] unknown=0.320312[-46]
+AUDIO min=-202 max=211 peak=211 mean=-0.465 rms=59.026 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=28 end_sample=102400 epoch=0 top=unknown score=0.691406 prep_ms=42.215 invoke_ms=18.113 total_ms=60.328 age_ms=60.392 rms=57.94 max=211 guarded=0 wraps=0
+SCORES down=0.078125[-108] go=0.042969[-117] left=0.003906[-127] no=0.050781[-115] off=0.050781[-115] on=0.039062[-118] right=0.000000[-128] stop=0.003906[-127] up=0.027344[-121] yes=0.003906[-127] silence=0.000000[-128] unknown=0.691406[49]
+AUDIO min=-202 max=211 peak=211 mean=-1.333 rms=57.942 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=29 end_sample=105600 epoch=0 top=down score=0.414062 prep_ms=42.214 invoke_ms=18.119 total_ms=60.333 age_ms=60.398 rms=59.96 max=259 guarded=0 wraps=0
+SCORES down=0.414062[-22] go=0.097656[-103] left=0.000000[-128] no=0.148438[-90] off=0.003906[-127] on=0.003906[-127] right=0.000000[-128] stop=0.011719[-125] up=0.000000[-128] yes=0.007812[-126] silence=0.000000[-128] unknown=0.308594[-49]
+AUDIO min=-305 max=259 peak=305 mean=0.482 rms=59.964 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=30 end_sample=108800 epoch=0 top=right score=0.566406 prep_ms=42.202 invoke_ms=18.112 total_ms=60.314 age_ms=60.377 rms=69.35 max=346 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.003906[-127] no=0.000000[-128] off=0.000000[-128] on=0.003906[-127] right=0.566406[17] stop=0.000000[-128] up=0.000000[-128] yes=0.000000[-128] silence=0.000000[-128] unknown=0.421875[-20]
+AUDIO min=-479 max=346 peak=479 mean=-0.232 rms=69.347 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=31 end_sample=112000 epoch=0 top=unknown score=0.757812 prep_ms=42.207 invoke_ms=18.116 total_ms=60.323 age_ms=60.389 rms=72.02 max=346 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.003906[-127] left=0.027344[-121] no=0.000000[-128] off=0.007812[-126] on=0.011719[-125] right=0.152344[-89] stop=0.003906[-127] up=0.015625[-124] yes=0.011719[-125] silence=0.000000[-128] unknown=0.757812[66]
+AUDIO min=-479 max=346 peak=479 mean=-0.373 rms=72.025 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=32 end_sample=115200 epoch=0 top=unknown score=0.816406 prep_ms=42.202 invoke_ms=18.119 total_ms=60.321 age_ms=60.384 rms=73.09 max=346 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.003906[-127] left=0.015625[-124] no=0.000000[-128] off=0.003906[-127] on=0.011719[-125] right=0.125000[-96] stop=0.003906[-127] up=0.011719[-125] yes=0.003906[-127] silence=0.000000[-128] unknown=0.816406[81]
+AUDIO min=-479 max=346 peak=479 mean=-0.524 rms=73.094 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=33 end_sample=118400 epoch=0 top=unknown score=0.683594 prep_ms=42.211 invoke_ms=18.120 total_ms=60.331 age_ms=60.396 rms=74.42 max=346 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.003906[-127] left=0.011719[-125] no=0.000000[-128] off=0.000000[-128] on=0.003906[-127] right=0.289062[-54] stop=0.000000[-128] up=0.003906[-127] yes=0.000000[-128] silence=0.000000[-128] unknown=0.683594[47]
+AUDIO min=-479 max=346 peak=479 mean=-0.095 rms=74.425 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=34 end_sample=121600 epoch=0 top=unknown score=0.789062 prep_ms=42.202 invoke_ms=18.115 total_ms=60.317 age_ms=60.380 rms=73.16 max=346 guarded=0 wraps=0
+SCORES down=0.023438[-122] go=0.027344[-121] left=0.003906[-127] no=0.003906[-127] off=0.027344[-121] on=0.039062[-118] right=0.003906[-127] stop=0.003906[-127] up=0.066406[-111] yes=0.007812[-126] silence=0.000000[-128] unknown=0.789062[74]
+AUDIO min=-479 max=346 peak=479 mean=-0.790 rms=73.160 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=35 end_sample=124800 epoch=0 top=unknown score=0.546875 prep_ms=42.220 invoke_ms=18.119 total_ms=60.339 age_ms=60.405 rms=61.21 max=226 guarded=0 wraps=0
+SCORES down=0.019531[-123] go=0.023438[-122] left=0.023438[-122] no=0.023438[-122] off=0.003906[-127] on=0.003906[-127] right=0.003906[-127] stop=0.000000[-128] up=0.000000[-128] yes=0.351562[-38] silence=0.000000[-128] unknown=0.546875[12]
+AUDIO min=-287 max=226 peak=287 mean=-0.481 rms=61.210 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=36 end_sample=128000 epoch=0 top=unknown score=0.718750 prep_ms=42.214 invoke_ms=18.113 total_ms=60.327 age_ms=60.390 rms=57.47 max=226 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.062500[-112] left=0.031250[-120] no=0.015625[-124] off=0.035156[-119] on=0.046875[-116] right=0.011719[-125] stop=0.003906[-127] up=0.015625[-124] yes=0.054688[-114] silence=0.003906[-127] unknown=0.718750[56]
+AUDIO min=-193 max=226 peak=226 mean=-0.567 rms=57.469 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=37 end_sample=131200 epoch=0 top=unknown score=0.824219 prep_ms=42.203 invoke_ms=18.121 total_ms=60.324 age_ms=60.389 rms=62.89 max=316 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.007812[-126] left=0.000000[-128] no=0.000000[-128] off=0.046875[-116] on=0.082031[-107] right=0.000000[-128] stop=0.000000[-128] up=0.023438[-122] yes=0.007812[-126] silence=0.000000[-128] unknown=0.824219[83]
+AUDIO min=-319 max=316 peak=319 mean=-0.539 rms=62.893 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=38 end_sample=134400 epoch=0 top=unknown score=0.839844 prep_ms=42.202 invoke_ms=18.119 total_ms=60.321 age_ms=60.385 rms=63.56 max=316 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.003906[-127] left=0.000000[-128] no=0.000000[-128] off=0.015625[-124] on=0.082031[-107] right=0.000000[-128] stop=0.003906[-127] up=0.039062[-118] yes=0.003906[-127] silence=0.000000[-128] unknown=0.839844[87]
+AUDIO min=-319 max=316 peak=319 mean=-0.475 rms=63.557 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=39 end_sample=137600 epoch=0 top=unknown score=0.835938 prep_ms=42.208 invoke_ms=18.118 total_ms=60.326 age_ms=60.391 rms=63.87 max=316 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.000000[-128] left=0.003906[-127] no=0.000000[-128] off=0.046875[-116] on=0.054688[-114] right=0.000000[-128] stop=0.003906[-127] up=0.035156[-119] yes=0.011719[-125] silence=0.000000[-128] unknown=0.835938[86]
+AUDIO min=-319 max=316 peak=319 mean=-0.155 rms=63.867 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=40 end_sample=140800 epoch=0 top=unknown score=0.941406 prep_ms=42.204 invoke_ms=18.119 total_ms=60.323 age_ms=60.386 rms=65.30 max=316 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.000000[-128] left=0.000000[-128] no=0.000000[-128] off=0.011719[-125] on=0.015625[-124] right=0.000000[-128] stop=0.000000[-128] up=0.019531[-123] yes=0.003906[-127] silence=0.000000[-128] unknown=0.941406[113]
+AUDIO min=-319 max=316 peak=319 mean=-0.680 rms=65.297 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=41 end_sample=144000 epoch=0 top=unknown score=0.863281 prep_ms=42.209 invoke_ms=18.116 total_ms=60.325 age_ms=60.390 rms=64.86 max=316 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.000000[-128] left=0.003906[-127] no=0.000000[-128] off=0.027344[-121] on=0.027344[-121] right=0.000000[-128] stop=0.007812[-126] up=0.046875[-116] yes=0.007812[-126] silence=0.000000[-128] unknown=0.863281[93]
+AUDIO min=-319 max=316 peak=319 mean=-0.101 rms=64.860 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=42 end_sample=147200 epoch=0 top=unknown score=0.886719 prep_ms=42.215 invoke_ms=18.114 total_ms=60.329 age_ms=60.392 rms=58.32 max=243 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.003906[-127] left=0.007812[-126] no=0.003906[-127] off=0.023438[-122] on=0.007812[-126] right=0.003906[-127] stop=0.003906[-127] up=0.027344[-121] yes=0.019531[-123] silence=0.000000[-128] unknown=0.886719[99]
+AUDIO min=-234 max=243 peak=243 mean=-0.940 rms=58.316 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=43 end_sample=150400 epoch=0 top=unknown score=0.937500 prep_ms=42.212 invoke_ms=18.120 total_ms=60.332 age_ms=60.398 rms=56.32 max=243 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.003906[-127] left=0.003906[-127] no=0.007812[-126] off=0.007812[-126] on=0.003906[-127] right=0.000000[-128] stop=0.003906[-127] up=0.023438[-122] yes=0.003906[-127] silence=0.000000[-128] unknown=0.937500[112]
+AUDIO min=-234 max=243 peak=243 mean=-0.093 rms=56.323 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=44 end_sample=153600 epoch=0 top=unknown score=0.917969 prep_ms=42.219 invoke_ms=18.115 total_ms=60.334 age_ms=60.398 rms=55.76 max=170 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.039062[-118] left=0.000000[-128] no=0.000000[-128] off=0.003906[-127] on=0.023438[-122] right=0.000000[-128] stop=0.000000[-128] up=0.003906[-127] yes=0.000000[-128] silence=0.000000[-128] unknown=0.917969[107]
+AUDIO min=-183 max=170 peak=183 mean=-1.167 rms=55.757 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=45 end_sample=156800 epoch=0 top=unknown score=0.871094 prep_ms=42.218 invoke_ms=18.118 total_ms=60.336 age_ms=60.401 rms=56.37 max=208 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.027344[-121] left=0.000000[-128] no=0.003906[-127] off=0.019531[-123] on=0.054688[-114] right=0.000000[-128] stop=0.000000[-128] up=0.015625[-124] yes=0.000000[-128] silence=0.000000[-128] unknown=0.871094[95]
+AUDIO min=-277 max=208 peak=277 mean=-0.781 rms=56.373 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=46 end_sample=160000 epoch=0 top=unknown score=0.644531 prep_ms=42.210 invoke_ms=18.112 total_ms=60.322 age_ms=60.386 rms=59.08 max=208 guarded=0 wraps=0
+SCORES down=0.027344[-121] go=0.031250[-120] left=0.003906[-127] no=0.003906[-127] off=0.046875[-116] on=0.175781[-83] right=0.000000[-128] stop=0.007812[-126] up=0.054688[-114] yes=0.003906[-127] silence=0.000000[-128] unknown=0.644531[37]
+AUDIO min=-277 max=208 peak=277 mean=-0.238 rms=59.076 near_clip=0 affine_out_of_range=0 wraps=0
+DIAG samples=161792 capture_rate=15987.0/s published=46 predictions=46 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114736 largest=73716 minimum=114544 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+KWS n=47 end_sample=163200 epoch=0 top=unknown score=0.847656 prep_ms=42.244 invoke_ms=18.297 total_ms=60.541 age_ms=60.605 rms=58.10 max=208 guarded=0 wraps=0
+SCORES down=0.023438[-122] go=0.027344[-121] left=0.003906[-127] no=0.007812[-126] off=0.015625[-124] on=0.054688[-114] right=0.003906[-127] stop=0.003906[-127] up=0.015625[-124] yes=0.000000[-128] silence=0.000000[-128] unknown=0.847656[89]
+AUDIO min=-277 max=208 peak=277 mean=0.223 rms=58.102 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=48 end_sample=166400 epoch=0 top=unknown score=0.820312 prep_ms=42.208 invoke_ms=18.115 total_ms=60.323 age_ms=60.386 rms=58.20 max=208 guarded=0 wraps=0
+SCORES down=0.035156[-119] go=0.035156[-119] left=0.011719[-125] no=0.011719[-125] off=0.011719[-125] on=0.007812[-126] right=0.007812[-126] stop=0.011719[-125] up=0.019531[-123] yes=0.027344[-121] silence=0.003906[-127] unknown=0.820312[82]
+AUDIO min=-277 max=208 peak=277 mean=-0.965 rms=58.205 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=49 end_sample=169600 epoch=0 top=unknown score=0.753906 prep_ms=42.209 invoke_ms=18.117 total_ms=60.326 age_ms=60.390 rms=55.52 max=208 guarded=0 wraps=0
+SCORES down=0.042969[-117] go=0.046875[-116] left=0.011719[-125] no=0.027344[-121] off=0.023438[-122] on=0.011719[-125] right=0.003906[-127] stop=0.011719[-125] up=0.035156[-119] yes=0.027344[-121] silence=0.003906[-127] unknown=0.753906[65]
+AUDIO min=-277 max=208 peak=277 mean=-0.392 rms=55.518 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=50 end_sample=172800 epoch=0 top=unknown score=0.628906 prep_ms=42.206 invoke_ms=18.122 total_ms=60.328 age_ms=60.390 rms=56.19 max=210 guarded=0 wraps=0
+SCORES down=0.097656[-103] go=0.054688[-114] left=0.035156[-119] no=0.054688[-114] off=0.023438[-122] on=0.007812[-126] right=0.011719[-125] stop=0.035156[-119] up=0.035156[-119] yes=0.015625[-124] silence=0.007812[-126] unknown=0.628906[33]
+AUDIO min=-205 max=210 peak=210 mean=-0.013 rms=56.193 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=51 end_sample=176000 epoch=0 top=unknown score=0.585938 prep_ms=42.207 invoke_ms=18.121 total_ms=60.328 age_ms=60.394 rms=51.69 max=210 guarded=0 wraps=0
+SCORES down=0.042969[-117] go=0.089844[-105] left=0.031250[-120] no=0.089844[-105] off=0.027344[-121] on=0.007812[-126] right=0.007812[-126] stop=0.023438[-122] up=0.058594[-113] yes=0.027344[-121] silence=0.003906[-127] unknown=0.585938[22]
+AUDIO min=-205 max=210 peak=210 mean=-0.924 rms=51.690 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=52 end_sample=179200 epoch=0 top=unknown score=0.773438 prep_ms=42.212 invoke_ms=18.115 total_ms=60.327 age_ms=60.388 rms=53.54 max=210 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.035156[-119] left=0.031250[-120] no=0.031250[-120] off=0.019531[-123] on=0.003906[-127] right=0.011719[-125] stop=0.011719[-125] up=0.015625[-124] yes=0.058594[-113] silence=0.000000[-128] unknown=0.773438[70]
+AUDIO min=-205 max=210 peak=210 mean=-1.069 rms=53.540 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=53 end_sample=182400 epoch=0 top=unknown score=0.312500 prep_ms=42.218 invoke_ms=18.119 total_ms=60.337 age_ms=60.402 rms=56.70 max=210 guarded=0 wraps=0
+SCORES down=0.046875[-116] go=0.085938[-106] left=0.019531[-123] no=0.054688[-114] off=0.062500[-112] on=0.007812[-126] right=0.003906[-127] stop=0.175781[-83] up=0.046875[-116] yes=0.175781[-83] silence=0.003906[-127] unknown=0.312500[-48]
+AUDIO min=-205 max=210 peak=210 mean=-0.451 rms=56.699 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=54 end_sample=185600 epoch=0 top=unknown score=0.523438 prep_ms=42.211 invoke_ms=18.116 total_ms=60.327 age_ms=60.389 rms=54.59 max=210 guarded=0 wraps=0
+SCORES down=0.070312[-110] go=0.050781[-115] left=0.007812[-126] no=0.050781[-115] off=0.039062[-118] on=0.011719[-125] right=0.000000[-128] stop=0.093750[-104] up=0.007812[-126] yes=0.144531[-91] silence=0.000000[-128] unknown=0.523438[6]
+AUDIO min=-205 max=210 peak=210 mean=0.171 rms=54.589 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=55 end_sample=188800 epoch=0 top=unknown score=0.683594 prep_ms=42.213 invoke_ms=18.124 total_ms=60.337 age_ms=60.402 rms=50.39 max=191 guarded=0 wraps=0
+SCORES down=0.050781[-115] go=0.007812[-126] left=0.007812[-126] no=0.027344[-121] off=0.007812[-126] on=0.003906[-127] right=0.000000[-128] stop=0.015625[-124] up=0.003906[-127] yes=0.187500[-80] silence=0.000000[-128] unknown=0.683594[47]
+AUDIO min=-205 max=191 peak=205 mean=-0.988 rms=50.387 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=56 end_sample=192000 epoch=0 top=unknown score=0.558594 prep_ms=42.202 invoke_ms=18.117 total_ms=60.319 age_ms=60.383 rms=50.34 max=191 guarded=0 wraps=0
+SCORES down=0.203125[-76] go=0.031250[-120] left=0.011719[-125] no=0.023438[-122] off=0.046875[-116] on=0.015625[-124] right=0.003906[-127] stop=0.062500[-112] up=0.015625[-124] yes=0.027344[-121] silence=0.003906[-127] unknown=0.558594[15]
+AUDIO min=-197 max=191 peak=197 mean=-0.957 rms=50.336 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=57 end_sample=195200 epoch=0 top=down score=0.375000 prep_ms=42.199 invoke_ms=18.119 total_ms=60.318 age_ms=60.382 rms=48.45 max=191 guarded=0 wraps=0
+SCORES down=0.375000[-32] go=0.089844[-105] left=0.003906[-127] no=0.042969[-117] off=0.019531[-123] on=0.042969[-117] right=0.000000[-128] stop=0.039062[-118] up=0.011719[-125] yes=0.003906[-127] silence=0.000000[-128] unknown=0.375000[-32]
+AUDIO min=-192 max=191 peak=192 mean=0.001 rms=48.455 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=58 end_sample=198400 epoch=0 top=unknown score=0.761719 prep_ms=42.214 invoke_ms=18.115 total_ms=60.329 age_ms=60.392 rms=44.33 max=143 guarded=0 wraps=0
+SCORES down=0.027344[-121] go=0.035156[-119] left=0.019531[-123] no=0.019531[-123] off=0.023438[-122] on=0.019531[-123] right=0.011719[-125] stop=0.027344[-121] up=0.019531[-123] yes=0.031250[-120] silence=0.003906[-127] unknown=0.761719[67]
+AUDIO min=-188 max=143 peak=188 mean=-0.757 rms=44.332 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=59 end_sample=201600 epoch=0 top=unknown score=0.792969 prep_ms=42.221 invoke_ms=18.121 total_ms=60.342 age_ms=60.406 rms=48.03 max=154 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.015625[-124] left=0.031250[-120] no=0.007812[-126] off=0.023438[-122] on=0.019531[-123] right=0.011719[-125] stop=0.027344[-121] up=0.019531[-123] yes=0.031250[-120] silence=0.003906[-127] unknown=0.792969[75]
+AUDIO min=-188 max=154 peak=188 mean=-1.109 rms=48.033 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=60 end_sample=204800 epoch=0 top=unknown score=0.867188 prep_ms=42.211 invoke_ms=18.112 total_ms=60.323 age_ms=60.384 rms=50.99 max=174 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.007812[-126] left=0.031250[-120] no=0.003906[-127] off=0.007812[-126] on=0.007812[-126] right=0.015625[-124] stop=0.011719[-125] up=0.003906[-127] yes=0.027344[-121] silence=0.007812[-126] unknown=0.867188[94]
+AUDIO min=-188 max=174 peak=188 mean=-0.250 rms=50.991 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=61 end_sample=208000 epoch=0 top=unknown score=0.800781 prep_ms=42.212 invoke_ms=18.119 total_ms=60.331 age_ms=60.396 rms=52.19 max=174 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.011719[-125] left=0.039062[-118] no=0.003906[-127] off=0.027344[-121] on=0.011719[-125] right=0.015625[-124] stop=0.019531[-123] up=0.007812[-126] yes=0.050781[-115] silence=0.007812[-126] unknown=0.800781[77]
+AUDIO min=-188 max=174 peak=188 mean=0.205 rms=52.192 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=62 end_sample=211200 epoch=0 top=unknown score=0.960938 prep_ms=42.201 invoke_ms=18.120 total_ms=60.321 age_ms=60.383 rms=57.33 max=231 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.003906[-127] no=0.000000[-128] off=0.000000[-128] on=0.000000[-128] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.031250[-120] silence=0.000000[-128] unknown=0.960938[118]
+AUDIO min=-249 max=231 peak=249 mean=-0.837 rms=57.328 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=63 end_sample=214400 epoch=0 top=unknown score=0.925781 prep_ms=42.239 invoke_ms=18.140 total_ms=60.379 age_ms=60.444 rms=61.53 max=321 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.003906[-127] no=0.000000[-128] off=0.003906[-127] on=0.000000[-128] right=0.000000[-128] stop=0.007812[-126] up=0.000000[-128] yes=0.050781[-115] silence=0.000000[-128] unknown=0.925781[109]
+AUDIO min=-249 max=321 peak=321 mean=-0.425 rms=61.530 near_clip=0 affine_out_of_range=0 wraps=0
+MODE compact; predictions remain unfiltered
+KWS n=64 end_sample=217600 epoch=0 top=unknown score=0.714844 prep_ms=42.208 invoke_ms=18.130 total_ms=60.338 age_ms=60.401 rms=65.25 max=321 guarded=0 wraps=0
+KWS n=65 end_sample=220800 epoch=0 top=unknown score=0.750000 prep_ms=42.215 invoke_ms=18.108 total_ms=60.323 age_ms=60.386 rms=65.89 max=321 guarded=0 wraps=0
+KWS n=66 end_sample=224000 epoch=0 top=yes score=0.640625 prep_ms=42.211 invoke_ms=18.115 total_ms=60.326 age_ms=60.385 rms=67.18 max=321 guarded=0 wraps=0
+KWS n=67 end_sample=227200 epoch=0 top=down score=0.464844 prep_ms=42.210 invoke_ms=18.109 total_ms=60.319 age_ms=60.382 rms=62.55 max=321 guarded=0 wraps=0
+KWS n=68 end_sample=230400 epoch=0 top=unknown score=0.648438 prep_ms=42.204 invoke_ms=18.114 total_ms=60.318 age_ms=60.377 rms=59.32 max=286 guarded=0 wraps=0
+KWS n=69 end_sample=233600 epoch=0 top=down score=0.796875 prep_ms=42.214 invoke_ms=18.110 total_ms=60.324 age_ms=60.387 rms=57.30 max=204 guarded=0 wraps=0
+KWS n=70 end_sample=236800 epoch=0 top=down score=0.609375 prep_ms=42.202 invoke_ms=18.115 total_ms=60.317 age_ms=60.376 rms=55.94 max=204 guarded=0 wraps=0
+KWS n=71 end_sample=240000 epoch=0 top=unknown score=0.605469 prep_ms=42.200 invoke_ms=18.111 total_ms=60.311 age_ms=60.375 rms=54.35 max=204 guarded=0 wraps=0
+DIAG samples=242176 capture_rate=16019.1/s published=71 predictions=71 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114736 largest=73716 minimum=114544 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+KWS n=72 end_sample=243200 epoch=0 top=unknown score=0.457031 prep_ms=42.220 invoke_ms=18.276 total_ms=60.496 age_ms=60.556 rms=56.07 max=204 guarded=0 wraps=0
+KWS n=73 end_sample=246400 epoch=0 top=unknown score=0.503906 prep_ms=42.188 invoke_ms=18.115 total_ms=60.303 age_ms=60.365 rms=57.80 max=204 guarded=0 wraps=0
+KWS n=74 end_sample=249600 epoch=0 top=unknown score=0.683594 prep_ms=42.190 invoke_ms=18.106 total_ms=60.296 age_ms=60.355 rms=55.60 max=174 guarded=0 wraps=0
+KWS n=75 end_sample=252800 epoch=0 top=unknown score=0.453125 prep_ms=42.185 invoke_ms=18.112 total_ms=60.297 age_ms=60.360 rms=56.82 max=217 guarded=0 wraps=0
+KWS n=76 end_sample=256000 epoch=0 top=unknown score=0.562500 prep_ms=42.193 invoke_ms=18.109 total_ms=60.302 age_ms=60.361 rms=55.99 max=217 guarded=0 wraps=0
+KWS n=77 end_sample=259200 epoch=0 top=unknown score=0.574219 prep_ms=42.201 invoke_ms=18.109 total_ms=60.310 age_ms=60.373 rms=54.03 max=217 guarded=0 wraps=0
+KWS n=78 end_sample=262400 epoch=0 top=unknown score=0.640625 prep_ms=42.206 invoke_ms=18.116 total_ms=60.322 age_ms=60.381 rms=51.21 max=217 guarded=0 wraps=0
+KWS n=79 end_sample=265600 epoch=0 top=unknown score=0.632812 prep_ms=42.209 invoke_ms=18.110 total_ms=60.319 age_ms=60.383 rms=48.98 max=217 guarded=0 wraps=0
+KWS n=80 end_sample=268800 epoch=0 top=unknown score=0.699219 prep_ms=42.222 invoke_ms=18.112 total_ms=60.334 age_ms=60.393 rms=47.57 max=150 guarded=0 wraps=0
+KWS n=81 end_sample=272000 epoch=0 top=unknown score=0.769531 prep_ms=42.222 invoke_ms=18.112 total_ms=60.334 age_ms=60.397 rms=48.16 max=151 guarded=0 wraps=0
+KWS n=82 end_sample=275200 epoch=0 top=unknown score=0.843750 prep_ms=42.218 invoke_ms=18.109 total_ms=60.327 age_ms=60.386 rms=48.08 max=151 guarded=0 wraps=0
+KWS n=83 end_sample=278400 epoch=0 top=unknown score=0.921875 prep_ms=42.222 invoke_ms=18.114 total_ms=60.336 age_ms=60.399 rms=48.30 max=151 guarded=0 wraps=0
+KWS n=84 end_sample=281600 epoch=0 top=unknown score=0.957031 prep_ms=42.220 invoke_ms=18.108 total_ms=60.328 age_ms=60.387 rms=49.88 max=151 guarded=0 wraps=0
+KWS n=85 end_sample=284800 epoch=0 top=unknown score=0.863281 prep_ms=42.226 invoke_ms=18.110 total_ms=60.336 age_ms=60.398 rms=49.78 max=151 guarded=0 wraps=0
+KWS n=86 end_sample=288000 epoch=0 top=unknown score=0.777344 prep_ms=42.221 invoke_ms=18.110 total_ms=60.331 age_ms=60.390 rms=49.07 max=150 guarded=0 wraps=0
+KWS n=87 end_sample=291200 epoch=0 top=unknown score=0.804688 prep_ms=42.226 invoke_ms=18.110 total_ms=60.336 age_ms=60.399 rms=50.62 max=150 guarded=0 wraps=0
+KWS n=88 end_sample=294400 epoch=0 top=unknown score=0.710938 prep_ms=42.220 invoke_ms=18.106 total_ms=60.326 age_ms=60.385 rms=50.86 max=151 guarded=0 wraps=0
+KWS n=89 end_sample=297600 epoch=0 top=unknown score=0.609375 prep_ms=42.215 invoke_ms=18.114 total_ms=60.329 age_ms=60.392 rms=53.14 max=168 guarded=0 wraps=0
+KWS n=90 end_sample=300800 epoch=0 top=unknown score=0.652344 prep_ms=42.213 invoke_ms=18.112 total_ms=60.325 age_ms=60.384 rms=52.32 max=173 guarded=0 wraps=0
+KWS n=91 end_sample=304000 epoch=0 top=unknown score=0.609375 prep_ms=42.218 invoke_ms=18.115 total_ms=60.333 age_ms=60.397 rms=53.50 max=173 guarded=0 wraps=0
+KWS n=92 end_sample=307200 epoch=0 top=unknown score=0.601562 prep_ms=42.217 invoke_ms=18.110 total_ms=60.327 age_ms=60.386 rms=55.96 max=179 guarded=0 wraps=0
+KWS n=93 end_sample=310400 epoch=0 top=unknown score=0.757812 prep_ms=42.219 invoke_ms=18.115 total_ms=60.334 age_ms=60.397 rms=55.84 max=179 guarded=0 wraps=0
+KWS n=94 end_sample=313600 epoch=0 top=unknown score=0.734375 prep_ms=42.212 invoke_ms=18.105 total_ms=60.317 age_ms=60.376 rms=54.14 max=179 guarded=0 wraps=0
+KWS n=95 end_sample=316800 epoch=0 top=unknown score=0.667969 prep_ms=42.210 invoke_ms=18.112 total_ms=60.322 age_ms=60.385 rms=54.18 max=179 guarded=0 wraps=0
+KWS n=96 end_sample=320000 epoch=0 top=unknown score=0.546875 prep_ms=42.204 invoke_ms=18.112 total_ms=60.316 age_ms=60.375 rms=53.72 max=188 guarded=0 wraps=0
+DIAG samples=322304 capture_rate=15987.2/s published=96 predictions=96 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114736 largest=73716 minimum=114544 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+KWS n=97 end_sample=323200 epoch=0 top=unknown score=0.570312 prep_ms=42.229 invoke_ms=18.282 total_ms=60.511 age_ms=60.578 rms=49.89 max=188 guarded=0 wraps=0
+KWS n=98 end_sample=326400 epoch=0 top=unknown score=0.613281 prep_ms=42.189 invoke_ms=18.110 total_ms=60.299 age_ms=60.359 rms=49.38 max=188 guarded=0 wraps=0
+KWS n=99 end_sample=329600 epoch=0 top=unknown score=0.632812 prep_ms=42.189 invoke_ms=18.113 total_ms=60.302 age_ms=60.364 rms=48.62 max=188 guarded=0 wraps=0
+KWS n=100 end_sample=332800 epoch=0 top=unknown score=0.781250 prep_ms=42.186 invoke_ms=18.108 total_ms=60.294 age_ms=60.353 rms=48.87 max=188 guarded=0 wraps=0
+KWS n=101 end_sample=336000 epoch=0 top=unknown score=0.656250 prep_ms=42.195 invoke_ms=18.110 total_ms=60.305 age_ms=60.369 rms=48.59 max=164 guarded=0 wraps=0
+KWS n=102 end_sample=339200 epoch=0 top=unknown score=0.769531 prep_ms=42.186 invoke_ms=18.106 total_ms=60.292 age_ms=60.351 rms=52.63 max=208 guarded=0 wraps=0
+KWS n=103 end_sample=342400 epoch=0 top=unknown score=0.898438 prep_ms=42.195 invoke_ms=18.112 total_ms=60.307 age_ms=60.370 rms=53.52 max=208 guarded=0 wraps=0
+KWS n=104 end_sample=345600 epoch=0 top=unknown score=0.871094 prep_ms=42.200 invoke_ms=18.115 total_ms=60.315 age_ms=60.375 rms=53.72 max=208 guarded=0 wraps=0
+KWS n=105 end_sample=348800 epoch=0 top=unknown score=0.933594 prep_ms=42.211 invoke_ms=18.112 total_ms=60.323 age_ms=60.386 rms=53.01 max=208 guarded=0 wraps=0
+KWS n=106 end_sample=352000 epoch=0 top=unknown score=0.929688 prep_ms=42.213 invoke_ms=18.109 total_ms=60.322 age_ms=60.381 rms=53.90 max=208 guarded=0 wraps=0
+KWS n=107 end_sample=355200 epoch=0 top=unknown score=0.757812 prep_ms=42.218 invoke_ms=18.115 total_ms=60.333 age_ms=60.396 rms=51.52 max=178 guarded=0 wraps=0
+KWS n=108 end_sample=358400 epoch=0 top=unknown score=0.742188 prep_ms=42.212 invoke_ms=18.110 total_ms=60.322 age_ms=60.381 rms=48.89 max=168 guarded=0 wraps=0
+KWS n=109 end_sample=361600 epoch=0 top=unknown score=0.621094 prep_ms=42.204 invoke_ms=18.111 total_ms=60.315 age_ms=60.378 rms=52.72 max=194 guarded=0 wraps=0
+KWS n=110 end_sample=364800 epoch=0 top=unknown score=0.718750 prep_ms=42.192 invoke_ms=18.110 total_ms=60.302 age_ms=60.361 rms=51.14 max=194 guarded=0 wraps=0
+KWS n=111 end_sample=368000 epoch=0 top=unknown score=0.742188 prep_ms=42.196 invoke_ms=18.113 total_ms=60.309 age_ms=60.373 rms=53.09 max=194 guarded=0 wraps=0
+KWS n=112 end_sample=371200 epoch=0 top=unknown score=0.699219 prep_ms=42.193 invoke_ms=18.110 total_ms=60.303 age_ms=60.361 rms=55.28 max=194 guarded=0 wraps=0
+KWS n=113 end_sample=374400 epoch=0 top=unknown score=0.652344 prep_ms=42.202 invoke_ms=18.111 total_ms=60.313 age_ms=60.376 rms=58.17 max=194 guarded=0 wraps=0
+KWS n=114 end_sample=377600 epoch=0 top=unknown score=0.566406 prep_ms=42.209 invoke_ms=18.115 total_ms=60.324 age_ms=60.383 rms=57.16 max=194 guarded=0 wraps=0
+KWS n=115 end_sample=380800 epoch=0 top=unknown score=0.781250 prep_ms=42.220 invoke_ms=18.115 total_ms=60.335 age_ms=60.398 rms=60.20 max=194 guarded=0 wraps=0
+KWS n=116 end_sample=384000 epoch=0 top=unknown score=0.828125 prep_ms=42.220 invoke_ms=18.107 total_ms=60.327 age_ms=60.386 rms=58.76 max=194 guarded=0 wraps=0
+KWS n=117 end_sample=387200 epoch=0 top=unknown score=0.871094 prep_ms=42.229 invoke_ms=18.112 total_ms=60.341 age_ms=60.404 rms=57.48 max=194 guarded=0 wraps=0
+KWS n=118 end_sample=390400 epoch=0 top=unknown score=0.859375 prep_ms=42.222 invoke_ms=18.110 total_ms=60.332 age_ms=60.391 rms=57.41 max=194 guarded=0 wraps=0
+KWS n=119 end_sample=393600 epoch=0 top=unknown score=0.890625 prep_ms=42.224 invoke_ms=18.111 total_ms=60.335 age_ms=60.399 rms=58.49 max=196 guarded=0 wraps=0
+KWS n=120 end_sample=396800 epoch=0 top=unknown score=0.871094 prep_ms=42.218 invoke_ms=18.109 total_ms=60.327 age_ms=60.386 rms=57.82 max=196 guarded=0 wraps=0
+KWS n=121 end_sample=400000 epoch=0 top=unknown score=0.585938 prep_ms=42.217 invoke_ms=18.114 total_ms=60.331 age_ms=60.395 rms=57.56 max=196 guarded=0 wraps=0
+DIAG samples=402432 capture_rate=16000.0/s published=121 predictions=121 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114736 largest=73716 minimum=114544 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+KWS n=122 end_sample=403200 epoch=0 top=unknown score=0.839844 prep_ms=42.237 invoke_ms=18.271 total_ms=60.508 age_ms=60.568 rms=56.80 max=196 guarded=0 wraps=0
+KWS n=123 end_sample=406400 epoch=0 top=unknown score=0.769531 prep_ms=42.217 invoke_ms=18.116 total_ms=60.333 age_ms=60.396 rms=55.51 max=196 guarded=0 wraps=0
+KWS n=124 end_sample=409600 epoch=0 top=unknown score=0.878906 prep_ms=42.221 invoke_ms=18.111 total_ms=60.332 age_ms=60.391 rms=53.43 max=163 guarded=0 wraps=0
+KWS n=125 end_sample=412800 epoch=0 top=unknown score=0.453125 prep_ms=42.217 invoke_ms=18.113 total_ms=60.330 age_ms=60.393 rms=53.42 max=210 guarded=0 wraps=0
+KWS n=126 end_sample=416000 epoch=0 top=unknown score=0.578125 prep_ms=42.213 invoke_ms=18.107 total_ms=60.320 age_ms=60.379 rms=53.05 max=210 guarded=0 wraps=0
+KWS n=127 end_sample=419200 epoch=0 top=unknown score=0.464844 prep_ms=42.217 invoke_ms=18.110 total_ms=60.327 age_ms=60.390 rms=52.08 max=210 guarded=0 wraps=0
+KWS n=128 end_sample=422400 epoch=0 top=unknown score=0.753906 prep_ms=42.211 invoke_ms=18.113 total_ms=60.324 age_ms=60.384 rms=52.46 max=210 guarded=0 wraps=0
+KWS n=129 end_sample=425600 epoch=0 top=unknown score=0.613281 prep_ms=42.211 invoke_ms=18.113 total_ms=60.324 age_ms=60.387 rms=51.54 max=210 guarded=0 wraps=0
+KWS n=130 end_sample=428800 epoch=0 top=unknown score=0.769531 prep_ms=42.214 invoke_ms=18.110 total_ms=60.324 age_ms=60.383 rms=48.66 max=168 guarded=0 wraps=0
+KWS n=131 end_sample=432000 epoch=0 top=unknown score=0.644531 prep_ms=42.218 invoke_ms=18.115 total_ms=60.333 age_ms=60.397 rms=50.88 max=171 guarded=0 wraps=0
+KWS n=132 end_sample=435200 epoch=0 top=unknown score=0.566406 prep_ms=42.210 invoke_ms=18.111 total_ms=60.321 age_ms=60.379 rms=51.14 max=171 guarded=0 wraps=0
+KWS n=133 end_sample=438400 epoch=0 top=down score=0.367188 prep_ms=42.210 invoke_ms=18.109 total_ms=60.319 age_ms=60.382 rms=53.96 max=189 guarded=0 wraps=0
+KWS n=134 end_sample=441600 epoch=0 top=unknown score=0.375000 prep_ms=42.205 invoke_ms=18.115 total_ms=60.320 age_ms=60.378 rms=52.49 max=192 guarded=0 wraps=0
+KWS n=135 end_sample=444800 epoch=0 top=unknown score=0.632812 prep_ms=42.210 invoke_ms=18.108 total_ms=60.318 age_ms=60.382 rms=55.56 max=192 guarded=0 wraps=0
+KWS n=136 end_sample=448000 epoch=0 top=unknown score=0.792969 prep_ms=42.207 invoke_ms=18.114 total_ms=60.321 age_ms=60.380 rms=54.86 max=192 guarded=0 wraps=0
+KWS n=137 end_sample=451200 epoch=0 top=unknown score=0.707031 prep_ms=42.208 invoke_ms=18.111 total_ms=60.319 age_ms=60.382 rms=54.27 max=192 guarded=0 wraps=0
+MODE verbose; predictions remain unfiltered
+KWS n=138 end_sample=454400 epoch=0 top=unknown score=0.800781 prep_ms=42.199 invoke_ms=18.142 total_ms=60.341 age_ms=60.500 rms=52.06 max=192 guarded=0 wraps=0
+SCORES down=0.031250[-120] go=0.011719[-125] left=0.019531[-123] no=0.039062[-118] off=0.003906[-127] on=0.003906[-127] right=0.003906[-127] stop=0.003906[-127] up=0.003906[-127] yes=0.078125[-108] silence=0.000000[-128] unknown=0.800781[77]
+AUDIO min=-198 max=192 peak=198 mean=-0.903 rms=52.060 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=139 end_sample=457600 epoch=0 top=unknown score=0.730469 prep_ms=42.209 invoke_ms=18.120 total_ms=60.329 age_ms=60.396 rms=53.16 max=173 guarded=0 wraps=0
+SCORES down=0.046875[-116] go=0.023438[-122] left=0.023438[-122] no=0.039062[-118] off=0.011719[-125] on=0.015625[-124] right=0.007812[-126] stop=0.031250[-120] up=0.027344[-121] yes=0.035156[-119] silence=0.007812[-126] unknown=0.730469[59]
+AUDIO min=-198 max=173 peak=198 mean=-0.462 rms=53.159 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=140 end_sample=460800 epoch=0 top=unknown score=0.671875 prep_ms=42.207 invoke_ms=18.114 total_ms=60.321 age_ms=60.382 rms=51.03 max=161 guarded=0 wraps=0
+SCORES down=0.210938[-74] go=0.007812[-126] left=0.007812[-126] no=0.050781[-115] off=0.003906[-127] on=0.007812[-126] right=0.000000[-128] stop=0.011719[-125] up=0.003906[-127] yes=0.019531[-123] silence=0.000000[-128] unknown=0.671875[44]
+AUDIO min=-183 max=161 peak=183 mean=-0.119 rms=51.028 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=141 end_sample=464000 epoch=0 top=unknown score=0.730469 prep_ms=42.208 invoke_ms=18.122 total_ms=60.330 age_ms=60.398 rms=50.13 max=178 guarded=0 wraps=0
+SCORES down=0.039062[-118] go=0.035156[-119] left=0.027344[-121] no=0.031250[-120] off=0.027344[-121] on=0.011719[-125] right=0.003906[-127] stop=0.015625[-124] up=0.023438[-122] yes=0.054688[-114] silence=0.003906[-127] unknown=0.730469[59]
+AUDIO min=-175 max=178 peak=178 mean=-0.521 rms=50.130 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=142 end_sample=467200 epoch=0 top=unknown score=0.675781 prep_ms=42.201 invoke_ms=18.117 total_ms=60.318 age_ms=60.379 rms=52.38 max=201 guarded=0 wraps=0
+SCORES down=0.027344[-121] go=0.015625[-124] left=0.042969[-117] no=0.019531[-123] off=0.031250[-120] on=0.011719[-125] right=0.015625[-124] stop=0.011719[-125] up=0.019531[-123] yes=0.101562[-102] silence=0.019531[-123] unknown=0.675781[45]
+AUDIO min=-175 max=201 peak=201 mean=-0.398 rms=52.381 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=143 end_sample=470400 epoch=0 top=unknown score=0.480469 prep_ms=42.209 invoke_ms=18.120 total_ms=60.329 age_ms=60.395 rms=51.94 max=201 guarded=0 wraps=0
+SCORES down=0.035156[-119] go=0.027344[-121] left=0.074219[-109] no=0.031250[-120] off=0.046875[-116] on=0.007812[-126] right=0.007812[-126] stop=0.027344[-121] up=0.027344[-121] yes=0.203125[-76] silence=0.031250[-120] unknown=0.480469[-5]
+AUDIO min=-175 max=201 peak=201 mean=-1.431 rms=51.936 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=144 end_sample=473600 epoch=0 top=unknown score=0.714844 prep_ms=42.209 invoke_ms=18.122 total_ms=60.331 age_ms=60.393 rms=52.54 max=201 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.007812[-126] left=0.070312[-110] no=0.011719[-125] off=0.035156[-119] on=0.003906[-127] right=0.011719[-125] stop=0.007812[-126] up=0.011719[-125] yes=0.093750[-104] silence=0.019531[-123] unknown=0.714844[55]
+AUDIO min=-173 max=201 peak=201 mean=-1.102 rms=52.537 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=145 end_sample=476800 epoch=0 top=unknown score=0.714844 prep_ms=42.218 invoke_ms=18.121 total_ms=60.339 age_ms=60.405 rms=56.26 max=229 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.019531[-123] no=0.000000[-128] off=0.000000[-128] on=0.000000[-128] right=0.257812[-62] stop=0.000000[-128] up=0.000000[-128] yes=0.003906[-127] silence=0.003906[-127] unknown=0.714844[55]
+AUDIO min=-247 max=229 peak=247 mean=-0.514 rms=56.264 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=146 end_sample=480000 epoch=0 top=unknown score=0.851562 prep_ms=42.212 invoke_ms=18.114 total_ms=60.326 age_ms=60.388 rms=57.17 max=229 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.046875[-116] no=0.000000[-128] off=0.003906[-127] on=0.000000[-128] right=0.082031[-107] stop=0.000000[-128] up=0.000000[-128] yes=0.011719[-125] silence=0.000000[-128] unknown=0.851562[90]
+AUDIO min=-247 max=229 peak=247 mean=-0.586 rms=57.167 near_clip=0 affine_out_of_range=0 wraps=0
+DIAG samples=482560 capture_rate=16019.2/s published=146 predictions=146 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114736 largest=73716 minimum=114544 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+KWS n=147 end_sample=483200 epoch=0 top=unknown score=0.906250 prep_ms=42.245 invoke_ms=18.292 total_ms=60.537 age_ms=60.601 rms=57.40 max=229 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.003906[-127] no=0.000000[-128] off=0.000000[-128] on=0.000000[-128] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.089844[-105] silence=0.000000[-128] unknown=0.906250[104]
+AUDIO min=-247 max=229 peak=247 mean=-1.683 rms=57.399 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=148 end_sample=486400 epoch=0 top=unknown score=0.781250 prep_ms=42.213 invoke_ms=18.114 total_ms=60.327 age_ms=60.388 rms=60.56 max=229 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.003906[-127] no=0.000000[-128] off=0.000000[-128] on=0.000000[-128] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.214844[-73] silence=0.000000[-128] unknown=0.781250[72]
+AUDIO min=-247 max=229 peak=247 mean=-0.244 rms=60.564 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=149 end_sample=489600 epoch=0 top=unknown score=0.828125 prep_ms=42.210 invoke_ms=18.115 total_ms=60.325 age_ms=60.390 rms=60.93 max=229 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.000000[-128] no=0.000000[-128] off=0.000000[-128] on=0.000000[-128] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.167969[-85] silence=0.000000[-128] unknown=0.828125[84]
+AUDIO min=-247 max=229 peak=247 mean=0.324 rms=60.928 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=150 end_sample=492800 epoch=0 top=yes score=0.890625 prep_ms=42.203 invoke_ms=18.119 total_ms=60.322 age_ms=60.383 rms=59.38 max=190 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.000000[-128] left=0.000000[-128] no=0.003906[-127] off=0.000000[-128] on=0.000000[-128] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.890625[100] silence=0.000000[-128] unknown=0.101562[-102]
+AUDIO min=-239 max=190 peak=239 mean=-1.001 rms=59.382 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=151 end_sample=496000 epoch=0 top=unknown score=0.777344 prep_ms=42.202 invoke_ms=18.118 total_ms=60.320 age_ms=60.388 rms=61.57 max=221 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.023438[-122] left=0.007812[-126] no=0.007812[-126] off=0.039062[-118] on=0.042969[-117] right=0.007812[-126] stop=0.003906[-127] up=0.003906[-127] yes=0.078125[-108] silence=0.000000[-128] unknown=0.777344[71]
+AUDIO min=-224 max=221 peak=224 mean=-0.410 rms=61.567 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=152 end_sample=499200 epoch=0 top=unknown score=0.695312 prep_ms=42.199 invoke_ms=18.121 total_ms=60.320 age_ms=60.383 rms=65.62 max=241 guarded=0 wraps=0
+SCORES down=0.015625[-124] go=0.035156[-119] left=0.023438[-122] no=0.015625[-124] off=0.058594[-113] on=0.042969[-117] right=0.007812[-126] stop=0.011719[-125] up=0.011719[-125] yes=0.078125[-108] silence=0.000000[-128] unknown=0.695312[50]
+AUDIO min=-224 max=241 peak=241 mean=0.647 rms=65.622 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=153 end_sample=502400 epoch=0 top=off score=0.390625 prep_ms=42.208 invoke_ms=18.114 total_ms=60.322 age_ms=60.390 rms=63.80 max=241 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.011719[-125] left=0.121094[-97] no=0.003906[-127] off=0.390625[-28] on=0.027344[-121] right=0.007812[-126] stop=0.042969[-117] up=0.058594[-113] yes=0.093750[-104] silence=0.015625[-124] unknown=0.218750[-72]
+AUDIO min=-213 max=241 peak=241 mean=-0.625 rms=63.797 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=154 end_sample=505600 epoch=0 top=yes score=0.359375 prep_ms=42.215 invoke_ms=18.117 total_ms=60.332 age_ms=60.393 rms=63.79 max=241 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.003906[-127] left=0.128906[-95] no=0.003906[-127] off=0.113281[-99] on=0.003906[-127] right=0.003906[-127] stop=0.007812[-126] up=0.007812[-126] yes=0.359375[-36] silence=0.003906[-127] unknown=0.359375[-36]
+AUDIO min=-213 max=241 peak=241 mean=-1.047 rms=63.792 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=155 end_sample=508800 epoch=0 top=unknown score=0.910156 prep_ms=42.225 invoke_ms=18.119 total_ms=60.344 age_ms=60.411 rms=63.80 max=241 guarded=0 wraps=0
+SCORES down=0.015625[-124] go=0.000000[-128] left=0.031250[-120] no=0.000000[-128] off=0.003906[-127] on=0.003906[-127] right=0.003906[-127] stop=0.003906[-127] up=0.003906[-127] yes=0.019531[-123] silence=0.003906[-127] unknown=0.910156[105]
+AUDIO min=-213 max=241 peak=241 mean=-0.639 rms=63.799 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=156 end_sample=512000 epoch=0 top=unknown score=0.925781 prep_ms=42.217 invoke_ms=18.110 total_ms=60.327 age_ms=60.388 rms=60.53 max=241 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.000000[-128] left=0.039062[-118] no=0.000000[-128] off=0.003906[-127] on=0.003906[-127] right=0.003906[-127] stop=0.000000[-128] up=0.000000[-128] yes=0.011719[-125] silence=0.003906[-127] unknown=0.925781[109]
+AUDIO min=-210 max=241 peak=241 mean=-0.381 rms=60.531 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=157 end_sample=515200 epoch=0 top=unknown score=0.980469 prep_ms=42.221 invoke_ms=18.118 total_ms=60.339 age_ms=60.406 rms=53.94 max=199 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.000000[-128] left=0.003906[-127] no=0.000000[-128] off=0.000000[-128] on=0.003906[-127] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.003906[-127] silence=0.000000[-128] unknown=0.980469[123]
+AUDIO min=-178 max=199 peak=199 mean=-1.387 rms=53.942 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=158 end_sample=518400 epoch=0 top=unknown score=0.921875 prep_ms=42.205 invoke_ms=18.117 total_ms=60.322 age_ms=60.384 rms=54.16 max=233 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.000000[-128] left=0.003906[-127] no=0.000000[-128] off=0.003906[-127] on=0.050781[-115] right=0.003906[-127] stop=0.000000[-128] up=0.000000[-128] yes=0.000000[-128] silence=0.000000[-128] unknown=0.921875[108]
+AUDIO min=-178 max=233 peak=233 mean=-0.169 rms=54.159 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=159 end_sample=521600 epoch=0 top=on score=0.710938 prep_ms=42.201 invoke_ms=18.118 total_ms=60.319 age_ms=60.385 rms=52.23 max=233 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.000000[-128] left=0.000000[-128] no=0.000000[-128] off=0.046875[-116] on=0.710938[54] right=0.000000[-128] stop=0.000000[-128] up=0.011719[-125] yes=0.000000[-128] silence=0.000000[-128] unknown=0.222656[-71]
+AUDIO min=-178 max=233 peak=233 mean=-0.433 rms=52.235 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=160 end_sample=524800 epoch=0 top=unknown score=0.488281 prep_ms=42.190 invoke_ms=18.114 total_ms=60.304 age_ms=60.367 rms=50.62 max=233 guarded=0 wraps=0
+SCORES down=0.042969[-117] go=0.023438[-122] left=0.007812[-126] no=0.011719[-125] off=0.097656[-103] on=0.238281[-67] right=0.000000[-128] stop=0.015625[-124] up=0.062500[-112] yes=0.011719[-125] silence=0.000000[-128] unknown=0.488281[-3]
+AUDIO min=-178 max=233 peak=233 mean=-0.289 rms=50.616 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=161 end_sample=528000 epoch=0 top=unknown score=0.761719 prep_ms=42.189 invoke_ms=18.120 total_ms=60.309 age_ms=60.376 rms=48.96 max=233 guarded=0 wraps=0
+SCORES down=0.027344[-121] go=0.011719[-125] left=0.003906[-127] no=0.007812[-126] off=0.031250[-120] on=0.101562[-102] right=0.003906[-127] stop=0.015625[-124] up=0.027344[-121] yes=0.007812[-126] silence=0.000000[-128] unknown=0.761719[67]
+AUDIO min=-165 max=233 peak=233 mean=0.136 rms=48.956 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=162 end_sample=531200 epoch=0 top=unknown score=0.519531 prep_ms=42.182 invoke_ms=18.116 total_ms=60.298 age_ms=60.360 rms=48.18 max=233 guarded=0 wraps=0
+SCORES down=0.078125[-108] go=0.058594[-113] left=0.011719[-125] no=0.023438[-122] off=0.050781[-115] on=0.058594[-113] right=0.003906[-127] stop=0.039062[-118] up=0.140625[-92] yes=0.007812[-126] silence=0.000000[-128] unknown=0.519531[5]
+AUDIO min=-145 max=233 peak=233 mean=-0.078 rms=48.176 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=163 end_sample=534400 epoch=0 top=unknown score=0.738281 prep_ms=42.201 invoke_ms=18.122 total_ms=60.323 age_ms=60.391 rms=45.47 max=153 guarded=0 wraps=0
+SCORES down=0.035156[-119] go=0.054688[-114] left=0.011719[-125] no=0.031250[-120] off=0.023438[-122] on=0.035156[-119] right=0.007812[-126] stop=0.015625[-124] up=0.031250[-120] yes=0.011719[-125] silence=0.003906[-127] unknown=0.738281[61]
+AUDIO min=-143 max=153 peak=153 mean=-0.151 rms=45.471 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=164 end_sample=537600 epoch=0 top=unknown score=0.738281 prep_ms=42.201 invoke_ms=18.121 total_ms=60.322 age_ms=60.384 rms=44.24 max=153 guarded=0 wraps=0
+SCORES down=0.039062[-118] go=0.054688[-114] left=0.011719[-125] no=0.031250[-120] off=0.031250[-120] on=0.035156[-119] right=0.007812[-126] stop=0.007812[-126] up=0.027344[-121] yes=0.011719[-125] silence=0.003906[-127] unknown=0.738281[61]
+AUDIO min=-143 max=153 peak=153 mean=-0.240 rms=44.241 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=165 end_sample=540800 epoch=0 top=unknown score=0.601562 prep_ms=42.201 invoke_ms=18.118 total_ms=60.319 age_ms=60.386 rms=44.79 max=166 guarded=0 wraps=0
+SCORES down=0.042969[-117] go=0.093750[-104] left=0.019531[-123] no=0.027344[-121] off=0.050781[-115] on=0.050781[-115] right=0.015625[-124] stop=0.015625[-124] up=0.050781[-115] yes=0.019531[-123] silence=0.011719[-125] unknown=0.601562[26]
+AUDIO min=-187 max=166 peak=187 mean=-0.870 rms=44.790 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=166 end_sample=544000 epoch=0 top=on score=0.437500 prep_ms=42.203 invoke_ms=18.116 total_ms=60.319 age_ms=60.380 rms=46.93 max=174 guarded=0 wraps=0
+SCORES down=0.023438[-122] go=0.019531[-123] left=0.000000[-128] no=0.007812[-126] off=0.066406[-111] on=0.437500[-16] right=0.000000[-128] stop=0.003906[-127] up=0.003906[-127] yes=0.000000[-128] silence=0.000000[-128] unknown=0.437500[-16]
+AUDIO min=-187 max=174 peak=187 mean=-0.738 rms=46.931 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=167 end_sample=547200 epoch=0 top=on score=0.503906 prep_ms=42.210 invoke_ms=18.121 total_ms=60.331 age_ms=60.399 rms=48.02 max=174 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.007812[-126] left=0.000000[-128] no=0.003906[-127] off=0.078125[-108] on=0.503906[1] right=0.000000[-128] stop=0.003906[-127] up=0.007812[-126] yes=0.003906[-127] silence=0.000000[-128] unknown=0.378906[-31]
+AUDIO min=-187 max=174 peak=187 mean=0.100 rms=48.022 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=168 end_sample=550400 epoch=0 top=on score=0.652344 prep_ms=42.207 invoke_ms=18.115 total_ms=60.322 age_ms=60.384 rms=49.79 max=174 guarded=0 wraps=0
+SCORES down=0.015625[-124] go=0.007812[-126] left=0.000000[-128] no=0.003906[-127] off=0.062500[-112] on=0.652344[39] right=0.000000[-128] stop=0.003906[-127] up=0.011719[-125] yes=0.003906[-127] silence=0.000000[-128] unknown=0.238281[-67]
+AUDIO min=-187 max=174 peak=187 mean=-0.017 rms=49.787 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=169 end_sample=553600 epoch=0 top=unknown score=0.523438 prep_ms=42.214 invoke_ms=18.122 total_ms=60.336 age_ms=60.403 rms=51.75 max=174 guarded=0 wraps=0
+SCORES down=0.039062[-118] go=0.003906[-127] left=0.000000[-128] no=0.011719[-125] off=0.023438[-122] on=0.394531[-27] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.003906[-127] silence=0.000000[-128] unknown=0.523438[6]
+AUDIO min=-187 max=174 peak=187 mean=-1.248 rms=51.754 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=170 end_sample=556800 epoch=0 top=unknown score=0.832031 prep_ms=42.203 invoke_ms=18.117 total_ms=60.320 age_ms=60.383 rms=54.95 max=228 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.003906[-127] left=0.003906[-127] no=0.000000[-128] off=0.015625[-124] on=0.093750[-104] right=0.003906[-127] stop=0.007812[-126] up=0.003906[-127] yes=0.027344[-121] silence=0.000000[-128] unknown=0.832031[85]
+AUDIO min=-211 max=228 peak=228 mean=0.684 rms=54.946 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=171 end_sample=560000 epoch=0 top=unknown score=0.898438 prep_ms=42.207 invoke_ms=18.120 total_ms=60.327 age_ms=60.394 rms=58.06 max=228 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.003906[-127] left=0.003906[-127] no=0.003906[-127] off=0.007812[-126] on=0.031250[-120] right=0.003906[-127] stop=0.003906[-127] up=0.000000[-128] yes=0.027344[-121] silence=0.003906[-127] unknown=0.898438[102]
+AUDIO min=-211 max=228 peak=228 mean=-0.524 rms=58.062 near_clip=0 affine_out_of_range=0 wraps=0
+DIAG samples=562688 capture_rate=16000.0/s published=171 predictions=171 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114736 largest=73716 minimum=114544 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+KWS n=172 end_sample=563200 epoch=0 top=unknown score=0.886719 prep_ms=42.234 invoke_ms=18.275 total_ms=60.509 age_ms=60.570 rms=60.42 max=228 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.003906[-127] left=0.003906[-127] no=0.000000[-128] off=0.015625[-124] on=0.042969[-117] right=0.003906[-127] stop=0.011719[-125] up=0.003906[-127] yes=0.019531[-123] silence=0.000000[-128] unknown=0.886719[99]
+AUDIO min=-211 max=228 peak=228 mean=-0.863 rms=60.418 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=173 end_sample=566400 epoch=0 top=unknown score=0.937500 prep_ms=42.206 invoke_ms=18.122 total_ms=60.328 age_ms=60.393 rms=60.15 max=228 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.000000[-128] left=0.000000[-128] no=0.000000[-128] off=0.007812[-126] on=0.039062[-118] right=0.000000[-128] stop=0.003906[-127] up=0.000000[-128] yes=0.003906[-127] silence=0.000000[-128] unknown=0.937500[112]
+AUDIO min=-211 max=228 peak=228 mean=-1.099 rms=60.154 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=174 end_sample=569600 epoch=0 top=unknown score=0.816406 prep_ms=42.197 invoke_ms=18.120 total_ms=60.317 age_ms=60.379 rms=59.58 max=228 guarded=0 wraps=0
+SCORES down=0.023438[-122] go=0.007812[-126] left=0.007812[-126] no=0.003906[-127] off=0.023438[-122] on=0.023438[-122] right=0.003906[-127] stop=0.050781[-115] up=0.007812[-126] yes=0.023438[-122] silence=0.000000[-128] unknown=0.816406[81]
+AUDIO min=-211 max=228 peak=228 mean=-0.218 rms=59.577 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=175 end_sample=572800 epoch=0 top=unknown score=0.824219 prep_ms=42.209 invoke_ms=18.120 total_ms=60.329 age_ms=60.397 rms=55.64 max=187 guarded=0 wraps=0
+SCORES down=0.023438[-122] go=0.007812[-126] left=0.027344[-121] no=0.011719[-125] off=0.023438[-122] on=0.015625[-124] right=0.007812[-126] stop=0.007812[-126] up=0.019531[-123] yes=0.031250[-120] silence=0.003906[-127] unknown=0.824219[83]
+AUDIO min=-208 max=187 peak=208 mean=-1.024 rms=55.644 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=176 end_sample=576000 epoch=0 top=unknown score=0.964844 prep_ms=42.203 invoke_ms=18.117 total_ms=60.320 age_ms=60.381 rms=52.02 max=187 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.000000[-128] left=0.007812[-126] no=0.000000[-128] off=0.000000[-128] on=0.003906[-127] right=0.007812[-126] stop=0.003906[-127] up=0.000000[-128] yes=0.000000[-128] silence=0.000000[-128] unknown=0.964844[119]
+AUDIO min=-190 max=187 peak=190 mean=-0.448 rms=52.025 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=177 end_sample=579200 epoch=0 top=unknown score=0.941406 prep_ms=42.217 invoke_ms=18.122 total_ms=60.339 age_ms=60.406 rms=50.17 max=155 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.000000[-128] left=0.015625[-124] no=0.000000[-128] off=0.000000[-128] on=0.003906[-127] right=0.015625[-124] stop=0.007812[-126] up=0.003906[-127] yes=0.000000[-128] silence=0.000000[-128] unknown=0.941406[113]
+AUDIO min=-190 max=155 peak=190 mean=-0.300 rms=50.166 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=178 end_sample=582400 epoch=0 top=unknown score=0.898438 prep_ms=42.199 invoke_ms=18.115 total_ms=60.314 age_ms=60.376 rms=54.06 max=279 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.031250[-120] no=0.000000[-128] off=0.000000[-128] on=0.000000[-128] right=0.066406[-111] stop=0.000000[-128] up=0.000000[-128] yes=0.000000[-128] silence=0.000000[-128] unknown=0.898438[102]
+AUDIO min=-269 max=279 peak=279 mean=-0.714 rms=54.062 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=179 end_sample=585600 epoch=0 top=unknown score=0.953125 prep_ms=42.210 invoke_ms=18.118 total_ms=60.328 age_ms=60.396 rms=57.69 max=294 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.007812[-126] no=0.000000[-128] off=0.000000[-128] on=0.000000[-128] right=0.035156[-119] stop=0.000000[-128] up=0.000000[-128] yes=0.000000[-128] silence=0.000000[-128] unknown=0.953125[116]
+AUDIO min=-269 max=294 peak=294 mean=-0.129 rms=57.694 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=180 end_sample=588800 epoch=0 top=unknown score=0.949219 prep_ms=42.212 invoke_ms=18.115 total_ms=60.327 age_ms=60.389 rms=65.68 max=294 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.003906[-127] left=0.007812[-126] no=0.000000[-128] off=0.000000[-128] on=0.003906[-127] right=0.019531[-123] stop=0.000000[-128] up=0.000000[-128] yes=0.011719[-125] silence=0.000000[-128] unknown=0.949219[115]
+AUDIO min=-272 max=294 peak=294 mean=-0.649 rms=65.678 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=181 end_sample=592000 epoch=0 top=unknown score=0.894531 prep_ms=42.219 invoke_ms=18.121 total_ms=60.340 age_ms=60.407 rms=68.73 max=294 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.011719[-125] no=0.000000[-128] off=0.000000[-128] on=0.000000[-128] right=0.058594[-113] stop=0.000000[-128] up=0.000000[-128] yes=0.019531[-123] silence=0.007812[-126] unknown=0.894531[101]
+AUDIO min=-272 max=294 peak=294 mean=-1.185 rms=68.728 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=182 end_sample=595200 epoch=0 top=unknown score=0.988281 prep_ms=42.214 invoke_ms=18.115 total_ms=60.329 age_ms=60.390 rms=70.01 max=294 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.000000[-128] no=0.000000[-128] off=0.000000[-128] on=0.000000[-128] right=0.007812[-126] stop=0.000000[-128] up=0.000000[-128] yes=0.003906[-127] silence=0.000000[-128] unknown=0.988281[125]
+AUDIO min=-272 max=294 peak=294 mean=-0.268 rms=70.006 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=183 end_sample=598400 epoch=0 top=unknown score=0.855469 prep_ms=42.214 invoke_ms=18.125 total_ms=60.339 age_ms=60.406 rms=67.26 max=294 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.007812[-126] no=0.000000[-128] off=0.000000[-128] on=0.000000[-128] right=0.003906[-127] stop=0.000000[-128] up=0.000000[-128] yes=0.128906[-95] silence=0.000000[-128] unknown=0.855469[91]
+AUDIO min=-272 max=294 peak=294 mean=-0.476 rms=67.265 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=184 end_sample=601600 epoch=0 top=unknown score=0.863281 prep_ms=42.215 invoke_ms=18.114 total_ms=60.329 age_ms=60.392 rms=65.66 max=253 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.019531[-123] no=0.000000[-128] off=0.007812[-126] on=0.003906[-127] right=0.011719[-125] stop=0.000000[-128] up=0.003906[-127] yes=0.054688[-114] silence=0.031250[-120] unknown=0.863281[93]
+AUDIO min=-272 max=253 peak=272 mean=-1.383 rms=65.663 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=185 end_sample=604800 epoch=0 top=unknown score=0.964844 prep_ms=42.221 invoke_ms=18.120 total_ms=60.341 age_ms=60.410 rms=60.75 max=215 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.003906[-127] no=0.000000[-128] off=0.007812[-126] on=0.003906[-127] right=0.007812[-126] stop=0.000000[-128] up=0.003906[-127] yes=0.003906[-127] silence=0.003906[-127] unknown=0.964844[119]
+AUDIO min=-202 max=215 peak=215 mean=-1.133 rms=60.749 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=186 end_sample=608000 epoch=0 top=unknown score=0.855469 prep_ms=42.208 invoke_ms=18.116 total_ms=60.324 age_ms=60.386 rms=64.92 max=274 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.113281[-99] no=0.000000[-128] off=0.003906[-127] on=0.000000[-128] right=0.007812[-126] stop=0.000000[-128] up=0.000000[-128] yes=0.015625[-124] silence=0.000000[-128] unknown=0.855469[91]
+AUDIO min=-234 max=274 peak=274 mean=0.331 rms=64.915 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=187 end_sample=611200 epoch=0 top=unknown score=0.960938 prep_ms=42.218 invoke_ms=18.122 total_ms=60.340 age_ms=60.407 rms=64.22 max=274 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.011719[-125] no=0.000000[-128] off=0.003906[-127] on=0.000000[-128] right=0.003906[-127] stop=0.000000[-128] up=0.003906[-127] yes=0.011719[-125] silence=0.003906[-127] unknown=0.960938[118]
+AUDIO min=-234 max=274 peak=274 mean=-0.353 rms=64.218 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=188 end_sample=614400 epoch=0 top=unknown score=0.968750 prep_ms=42.207 invoke_ms=18.113 total_ms=60.320 age_ms=60.382 rms=62.81 max=274 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.007812[-126] no=0.000000[-128] off=0.007812[-126] on=0.003906[-127] right=0.000000[-128] stop=0.000000[-128] up=0.003906[-127] yes=0.007812[-126] silence=0.000000[-128] unknown=0.968750[120]
+AUDIO min=-234 max=274 peak=274 mean=-0.880 rms=62.815 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=189 end_sample=617600 epoch=0 top=unknown score=0.875000 prep_ms=42.206 invoke_ms=18.122 total_ms=60.328 age_ms=60.397 rms=65.10 max=274 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.007812[-126] left=0.066406[-111] no=0.003906[-127] off=0.007812[-126] on=0.000000[-128] right=0.011719[-125] stop=0.000000[-128] up=0.011719[-125] yes=0.011719[-125] silence=0.000000[-128] unknown=0.875000[96]
+AUDIO min=-250 max=274 peak=274 mean=0.861 rms=65.097 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=190 end_sample=620800 epoch=0 top=unknown score=0.687500 prep_ms=42.201 invoke_ms=18.115 total_ms=60.316 age_ms=60.379 rms=65.61 max=274 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.250000[-64] left=0.000000[-128] no=0.050781[-115] off=0.000000[-128] on=0.003906[-127] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.000000[-128] silence=0.000000[-128] unknown=0.687500[48]
+AUDIO min=-250 max=274 peak=274 mean=-0.369 rms=65.607 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=191 end_sample=624000 epoch=0 top=go score=0.460938 prep_ms=42.199 invoke_ms=18.123 total_ms=60.322 age_ms=60.389 rms=58.69 max=261 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.460938[-10] left=0.000000[-128] no=0.460938[-10] off=0.000000[-128] on=0.000000[-128] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.000000[-128] silence=0.000000[-128] unknown=0.062500[-112]
+AUDIO min=-250 max=261 peak=261 mean=-0.987 rms=58.690 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=192 end_sample=627200 epoch=0 top=no score=0.496094 prep_ms=42.191 invoke_ms=18.114 total_ms=60.305 age_ms=60.368 rms=60.25 max=261 guarded=0 wraps=0
+SCORES down=0.011719[-125] go=0.242188[-66] left=0.000000[-128] no=0.496094[-1] off=0.003906[-127] on=0.000000[-128] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.003906[-127] silence=0.000000[-128] unknown=0.242188[-66]
+AUDIO min=-250 max=261 peak=261 mean=-1.399 rms=60.252 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=193 end_sample=630400 epoch=0 top=no score=0.707031 prep_ms=42.201 invoke_ms=18.117 total_ms=60.318 age_ms=60.385 rms=60.56 max=261 guarded=0 wraps=0
+SCORES down=0.007812[-126] go=0.058594[-113] left=0.000000[-128] no=0.707031[53] off=0.000000[-128] on=0.000000[-128] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.003906[-127] silence=0.000000[-128] unknown=0.222656[-71]
+AUDIO min=-250 max=261 peak=261 mean=0.606 rms=60.557 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=194 end_sample=633600 epoch=0 top=unknown score=0.687500 prep_ms=42.194 invoke_ms=18.117 total_ms=60.311 age_ms=60.373 rms=71.06 max=463 guarded=0 wraps=0
+SCORES down=0.027344[-121] go=0.023438[-122] left=0.066406[-111] no=0.019531[-123] off=0.019531[-123] on=0.007812[-126] right=0.007812[-126] stop=0.042969[-117] up=0.031250[-120] yes=0.050781[-115] silence=0.007812[-126] unknown=0.687500[48]
+AUDIO min=-404 max=463 peak=463 mean=-1.668 rms=71.063 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=195 end_sample=636800 epoch=0 top=down score=0.613281 prep_ms=42.203 invoke_ms=18.120 total_ms=60.323 age_ms=60.388 rms=80.05 max=466 guarded=0 wraps=0
+SCORES down=0.613281[29] go=0.007812[-126] left=0.003906[-127] no=0.011719[-125] off=0.000000[-128] on=0.000000[-128] right=0.000000[-128] stop=0.007812[-126] up=0.000000[-128] yes=0.003906[-127] silence=0.000000[-128] unknown=0.343750[-40]
+AUDIO min=-404 max=466 peak=466 mean=-0.056 rms=80.052 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=196 end_sample=640000 epoch=0 top=down score=0.855469 prep_ms=42.202 invoke_ms=18.119 total_ms=60.321 age_ms=60.383 rms=84.21 max=466 guarded=0 wraps=0
+SCORES down=0.855469[91] go=0.011719[-125] left=0.003906[-127] no=0.007812[-126] off=0.000000[-128] on=0.003906[-127] right=0.000000[-128] stop=0.003906[-127] up=0.000000[-128] yes=0.003906[-127] silence=0.000000[-128] unknown=0.113281[-99]
+AUDIO min=-404 max=466 peak=466 mean=-0.486 rms=84.207 near_clip=0 affine_out_of_range=0 wraps=0
+DIAG samples=642816 capture_rate=15987.2/s published=196 predictions=196 rx_overruns=0 read_errors=0 malformed=0 discarded_reads=0 dropped_windows=0 epoch=0 last_error=ESP_OK
+MEM internal_free=114736 largest=73716 minimum=114544 psram_size=8388608 psram_free=8384788 capture_stack_free=5116 loop_stack_free=5308 arena_guards=PASS heap_integrity=PASS
+KWS n=197 end_sample=643200 epoch=0 top=down score=0.394531 prep_ms=42.241 invoke_ms=18.293 total_ms=60.534 age_ms=60.601 rms=87.23 max=466 guarded=0 wraps=0
+SCORES down=0.394531[-27] go=0.007812[-126] left=0.222656[-71] no=0.035156[-119] off=0.000000[-128] on=0.000000[-128] right=0.000000[-128] stop=0.007812[-126] up=0.000000[-128] yes=0.039062[-118] silence=0.000000[-128] unknown=0.296875[-52]
+AUDIO min=-404 max=466 peak=466 mean=-0.680 rms=87.235 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=198 end_sample=646400 epoch=0 top=down score=0.898438 prep_ms=42.212 invoke_ms=18.117 total_ms=60.329 age_ms=60.390 rms=87.94 max=466 guarded=0 wraps=0
+SCORES down=0.898438[102] go=0.000000[-128] left=0.011719[-125] no=0.015625[-124] off=0.000000[-128] on=0.000000[-128] right=0.000000[-128] stop=0.000000[-128] up=0.000000[-128] yes=0.011719[-125] silence=0.000000[-128] unknown=0.058594[-113]
+AUDIO min=-404 max=466 peak=466 mean=-0.315 rms=87.936 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=199 end_sample=649600 epoch=0 top=left score=0.503906 prep_ms=42.214 invoke_ms=18.120 total_ms=60.334 age_ms=60.401 rms=79.68 max=466 guarded=0 wraps=0
+SCORES down=0.027344[-121] go=0.011719[-125] left=0.503906[1] no=0.058594[-113] off=0.007812[-126] on=0.000000[-128] right=0.003906[-127] stop=0.007812[-126] up=0.007812[-126] yes=0.160156[-87] silence=0.000000[-128] unknown=0.210938[-74]
+AUDIO min=-387 max=466 peak=466 mean=0.240 rms=79.679 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=200 end_sample=652800 epoch=0 top=left score=0.574219 prep_ms=42.210 invoke_ms=18.115 total_ms=60.325 age_ms=60.387 rms=67.84 max=343 guarded=0 wraps=0
+SCORES down=0.054688[-114] go=0.000000[-128] left=0.574219[19] no=0.042969[-117] off=0.003906[-127] on=0.000000[-128] right=0.000000[-128] stop=0.007812[-126] up=0.000000[-128] yes=0.156250[-88] silence=0.000000[-128] unknown=0.156250[-88]
+AUDIO min=-387 max=343 peak=387 mean=-0.497 rms=67.840 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=201 end_sample=656000 epoch=0 top=down score=0.355469 prep_ms=42.208 invoke_ms=18.119 total_ms=60.327 age_ms=60.395 rms=60.81 max=324 guarded=0 wraps=0
+SCORES down=0.355469[-37] go=0.019531[-123] left=0.039062[-118] no=0.023438[-122] off=0.074219[-109] on=0.039062[-118] right=0.000000[-128] stop=0.054688[-114] up=0.062500[-112] yes=0.062500[-112] silence=0.000000[-128] unknown=0.265625[-60]
+AUDIO min=-362 max=324 peak=362 mean=-0.610 rms=60.808 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=202 end_sample=659200 epoch=0 top=unknown score=0.832031 prep_ms=42.210 invoke_ms=18.112 total_ms=60.322 age_ms=60.384 rms=53.43 max=211 guarded=0 wraps=0
+SCORES down=0.039062[-118] go=0.003906[-127] left=0.019531[-123] no=0.011719[-125] off=0.023438[-122] on=0.011719[-125] right=0.000000[-128] stop=0.019531[-123] up=0.003906[-127] yes=0.035156[-119] silence=0.000000[-128] unknown=0.832031[85]
+AUDIO min=-274 max=211 peak=274 mean=-0.114 rms=53.428 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=203 end_sample=662400 epoch=0 top=unknown score=0.945312 prep_ms=42.204 invoke_ms=18.118 total_ms=60.322 age_ms=60.389 rms=51.58 max=211 guarded=0 wraps=0
+SCORES down=0.027344[-121] go=0.000000[-128] left=0.003906[-127] no=0.011719[-125] off=0.000000[-128] on=0.000000[-128] right=0.000000[-128] stop=0.003906[-127] up=0.000000[-128] yes=0.003906[-127] silence=0.000000[-128] unknown=0.945312[114]
+AUDIO min=-274 max=211 peak=274 mean=-1.105 rms=51.581 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=204 end_sample=665600 epoch=0 top=unknown score=0.910156 prep_ms=42.206 invoke_ms=18.121 total_ms=60.327 age_ms=60.389 rms=46.94 max=155 guarded=0 wraps=0
+SCORES down=0.003906[-127] go=0.015625[-124] left=0.015625[-124] no=0.019531[-123] off=0.011719[-125] on=0.003906[-127] right=0.003906[-127] stop=0.003906[-127] up=0.003906[-127] yes=0.007812[-126] silence=0.000000[-128] unknown=0.910156[105]
+AUDIO min=-143 max=155 peak=155 mean=0.267 rms=46.936 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=205 end_sample=668800 epoch=0 top=unknown score=0.953125 prep_ms=42.209 invoke_ms=18.122 total_ms=60.331 age_ms=60.398 rms=48.31 max=155 guarded=0 wraps=0
+SCORES down=0.000000[-128] go=0.000000[-128] left=0.015625[-124] no=0.007812[-126] off=0.000000[-128] on=0.000000[-128] right=0.015625[-124] stop=0.000000[-128] up=0.000000[-128] yes=0.000000[-128] silence=0.000000[-128] unknown=0.953125[116]
+AUDIO min=-165 max=155 peak=165 mean=-0.245 rms=48.310 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=206 end_sample=672000 epoch=0 top=unknown score=0.710938 prep_ms=42.200 invoke_ms=18.114 total_ms=60.314 age_ms=60.376 rms=47.95 max=155 guarded=0 wraps=0
+SCORES down=0.039062[-118] go=0.062500[-112] left=0.031250[-120] no=0.039062[-118] off=0.023438[-122] on=0.019531[-123] right=0.011719[-125] stop=0.023438[-122] up=0.011719[-125] yes=0.035156[-119] silence=0.000000[-128] unknown=0.710938[54]
+AUDIO min=-165 max=155 peak=165 mean=0.038 rms=47.946 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=207 end_sample=675200 epoch=0 top=unknown score=0.683594 prep_ms=42.205 invoke_ms=18.120 total_ms=60.325 age_ms=60.392 rms=48.40 max=151 guarded=0 wraps=0
+SCORES down=0.023438[-122] go=0.050781[-115] left=0.066406[-111] no=0.031250[-120] off=0.027344[-121] on=0.015625[-124] right=0.019531[-123] stop=0.015625[-124] up=0.007812[-126] yes=0.050781[-115] silence=0.003906[-127] unknown=0.683594[47]
+AUDIO min=-165 max=151 peak=165 mean=-0.557 rms=48.404 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=208 end_sample=678400 epoch=0 top=unknown score=0.773438 prep_ms=42.201 invoke_ms=18.123 total_ms=60.324 age_ms=60.386 rms=50.48 max=167 guarded=0 wraps=0
+SCORES down=0.019531[-123] go=0.035156[-119] left=0.042969[-117] no=0.019531[-123] off=0.019531[-123] on=0.011719[-125] right=0.019531[-123] stop=0.027344[-121] up=0.011719[-125] yes=0.019531[-123] silence=0.003906[-127] unknown=0.773438[70]
+AUDIO min=-190 max=167 peak=190 mean=-0.143 rms=50.485 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=209 end_sample=681600 epoch=0 top=unknown score=0.644531 prep_ms=42.207 invoke_ms=18.116 total_ms=60.323 age_ms=60.389 rms=53.23 max=167 guarded=0 wraps=0
+SCORES down=0.054688[-114] go=0.054688[-114] left=0.035156[-119] no=0.031250[-120] off=0.046875[-116] on=0.035156[-119] right=0.007812[-126] stop=0.031250[-120] up=0.027344[-121] yes=0.031250[-120] silence=0.000000[-128] unknown=0.644531[37]
+AUDIO min=-190 max=167 peak=190 mean=-1.108 rms=53.226 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=210 end_sample=684800 epoch=0 top=unknown score=0.675781 prep_ms=42.199 invoke_ms=18.122 total_ms=60.321 age_ms=60.384 rms=55.08 max=173 guarded=0 wraps=0
+SCORES down=0.031250[-120] go=0.050781[-115] left=0.050781[-115] no=0.078125[-108] off=0.031250[-120] on=0.011719[-125] right=0.011719[-125] stop=0.019531[-123] up=0.019531[-123] yes=0.015625[-124] silence=0.000000[-128] unknown=0.675781[45]
+AUDIO min=-190 max=173 peak=190 mean=-1.403 rms=55.079 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=211 end_sample=688000 epoch=0 top=unknown score=0.578125 prep_ms=42.203 invoke_ms=18.117 total_ms=60.320 age_ms=60.387 rms=57.09 max=173 guarded=0 wraps=0
+SCORES down=0.089844[-105] go=0.078125[-108] left=0.019531[-123] no=0.066406[-111] off=0.042969[-117] on=0.042969[-117] right=0.003906[-127] stop=0.019531[-123] up=0.050781[-115] yes=0.011719[-125] silence=0.000000[-128] unknown=0.578125[20]
+AUDIO min=-190 max=173 peak=190 mean=-0.754 rms=57.086 near_clip=0 affine_out_of_range=0 wraps=0
+KWS n=212 end_sample=691200 epoch=0 top=unknown score=0.625000 prep_ms=42.199 invoke_ms=18.122 total_ms=60.321 age_ms=60.382 rms=56.41 max=173 guarded=0 wraps=0
+SCORES down=0.062500[-112] go=0.070312[-110] left=0.015625[-124] no=0.046875[-116] off=0.054688[-114] on=0.031250[-120] right=0.003906[-127] stop=0.027344[-121] up=0.054688[-114] yes=0.011719[-125] silence=0.000000[-128] unknown=0.625000[32]
+AUDIO min=-190 max=173 peak=190 mean=-0.160 rms=56.409 near_clip=0 affine_out_of_range=0 wraps=0
